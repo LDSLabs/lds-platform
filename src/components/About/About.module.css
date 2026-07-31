@@ -1,0 +1,29 @@
+.section {
+  padding-block: var(--space-9);
+}
+
+.title {
+  font-size: var(--font-size-3xl);
+  letter-spacing: -0.01em;
+}
+
+.paragraph {
+  margin-top: var(--space-4);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-normal);
+  max-width: 680px;
+}
+
+.contactLink {
+  display: inline-block;
+  margin-top: var(--space-5);
+  color: var(--color-accent-strong);
+  text-decoration: none;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+}
+
+.contactLink:hover {
+  text-decoration: underline;
+}

@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "LDS Labs — Developer Products Built to Help You Ship Faster",
-    "description": "LDS Labs builds developer products and starters focused on production-ready foundations. The first product, Spring Boot SaaS Starter, helps teams move to faster software delivery. Join the early access list.",
-    "keywords": "developer products, spring boot starter, saas boilerplate, java saas starter, production-ready spring boot, developer tools",
-    "ogTitle": "LDS Labs — Stop rebuilding the foundation. Start shipping.",
-    "ogDescription": "Developer products and starters built around production-ready foundations. First release: Spring Boot SaaS Starter, currently in development.",
-    "twitterTitle": "LDS Labs — Stop rebuilding the foundation. Start shipping.",
-    "twitterDescription": "Developer products and starters built around production-ready foundations. First release: Spring Boot SaaS Starter, currently in development."
+    "title": "LDS SaaS Starter — Multi-Tenant Backend Foundation with Java & Spring Boot | LDS Labs",
+    "description": "LDS SaaS Starter: a Java and Spring Boot backend foundation for starting SaaS applications, with authentication, multi-tenancy, permissions, auditing, Docker, tests and a complete reference application.",
+    "keywords": "java saas starter, spring boot multi-tenant, saas backend java, spring boot jwt authentication, founder license, saas starter kit",
+    "ogTitle": "LDS SaaS Starter — Ship your next SaaS with Java and Spring Boot faster",
+    "ogDescription": "A professional foundation for starting multi-tenant SaaS applications with Java and Spring Boot — without rebuilding authentication, permissions, auditing, Docker and initial infrastructure from scratch.",
+    "twitterTitle": "LDS SaaS Starter — Ship your next SaaS with Java and Spring Boot faster",
+    "twitterDescription": "A professional foundation for starting multi-tenant SaaS applications with Java and Spring Boot — without rebuilding authentication, permissions, auditing, Docker and initial infrastructure from scratch."
   },
   "common": {
     "skipToContent": "Skip to content",
@@ -17,114 +17,222 @@
   "nav": {
     "primaryLabel": "Primary",
     "product": "Product",
-    "benefits": "Benefits",
-    "waitlist": "Waitlist",
-    "cta": "Join the waitlist"
+    "features": "Features",
+    "package": "What's included",
+    "pricing": "Founder License",
+    "faq": "FAQ",
+    "about": "About",
+    "cta": "Buy Founder License"
   },
   "hero": {
-    "eyebrow": "Built in public · Early access",
-    "title": "Stop rebuilding the foundation. Start shipping your Spring Boot SaaS.",
-    "subtitle": "A production-ready Spring Boot foundation for developers building SaaS products — skip the boilerplate and start on the business logic that actually matters. Still in development: join the waitlist for early access and a say in what ships first.",
-    "productLabel": "First product",
-    "primaryCta": "Get early access",
-    "secondaryCta": "See what's inside",
-    "credibilityLabel": "Why trust this project",
-    "credibility": {
-      "builtInPublic": "Built in public",
-      "productionFocused": "Production-focused engineering",
-      "realWorldExperience": "Grounded in real-world architecture",
-      "communityDriven": "Community-shaped roadmap"
-    }
+    "eyebrow": "Java 21 · Spring Boot · Multi-tenant",
+    "title": "Ship your next SaaS with Java and Spring Boot faster",
+    "subtitle": "A professional backend foundation with secure authentication, multiple organizations, permissions, auditing, PostgreSQL, Flyway, Docker, automated tests and a complete reference application.",
+    "primaryCta": "Buy Founder License",
+    "secondaryCta": "See what's included",
+    "versionNote": "LDS SaaS Starter v1.0.0 · Source code and documentation"
   },
-  "product": {
-    "eyebrow": "Flagship product · In active development",
-    "name": "Spring Boot SaaS Starter",
-    "description": "A production-ready starting point for Spring Boot SaaS products. It already makes the infrastructure decisions every team repeats, so you can go from clone to your first business rule in hours, not weeks.",
-    "includedTitle": "What's already built",
-    "plannedTitle": "What's planned next",
-    "status": {
-      "planned": "Planned"
-    },
-    "included": [
-      { "name": "Java 21", "detail": "Modern LTS language baseline" },
-      { "name": "Spring Boot 4", "detail": "Built on the current major version from day one" },
-      { "name": "PostgreSQL", "detail": "Production-grade relational data store" },
-      { "name": "Flyway", "detail": "Every schema change versioned and repeatable" },
-      { "name": "Docker", "detail": "The same environment from your laptop to production" },
-      { "name": "OpenAPI", "detail": "API docs generated from the code, always in sync" },
-      { "name": "GitHub Actions", "detail": "Tests and builds run on every push, no setup required" },
-      { "name": "Feature-based architecture", "detail": "Code organized by business capability, not technical layer" }
+  "problem": {
+    "title": "The problem LDS SaaS Starter solves",
+    "intro": "New SaaS products often repeat the same structural work:",
+    "items": [
+      "Authentication",
+      "Refresh token",
+      "Organizations",
+      "Tenant isolation",
+      "Permissions",
+      "Auditing",
+      "Migrations",
+      "Docker",
+      "Documentation",
+      "Tests"
     ],
-    "planned": [
-      { "name": "Authentication", "detail": "Sign-up, login and session handling" },
-      { "name": "RBAC", "detail": "Role-based permissions for teams and accounts" },
-      { "name": "Multi-tenancy", "detail": "Isolated data per customer, built in" }
+    "message": "LDS SaaS Starter delivers that foundation so developers can focus their work on their own product's business rules."
+  },
+  "features": {
+    "title": "Included features",
+    "subtitle": "Structural features implemented and tested in LDS SaaS Starter v1.0.0.",
+    "items": [
+      { "name": "Java 21", "detail": "Modern LTS language baseline" },
+      { "name": "Spring Boot", "detail": "Backend framework used as the application's foundation" },
+      { "name": "JWT RS256 authentication", "detail": "Token issuance and validation signed with an asymmetric key" },
+      { "name": "Refresh token rotation", "detail": "Secure session renewal without constant re-authentication" },
+      { "name": "MFA", "detail": "Multi-factor authentication available for user accounts" },
+      { "name": "Multiple organizations", "detail": "Support for more than one organization per installation" },
+      { "name": "Tenant isolation", "detail": "Enforced via TenantContext and tenant-scoped queries" },
+      { "name": "RBAC and permissions", "detail": "Role-based access control with granular permissions" },
+      { "name": "Append-only auditing", "detail": "Relevant events are recorded without being overwritten" },
+      { "name": "PostgreSQL", "detail": "Relational database used by the application" },
+      { "name": "Flyway", "detail": "Versioned, repeatable schema migrations" },
+      { "name": "Docker and Docker Compose", "detail": "Containerized development and runtime environment" },
+      { "name": "OpenAPI", "detail": "API documentation generated from the code" },
+      { "name": "RFC 7807", "detail": "Standardized error responses in problem+json format" },
+      { "name": "Unit and integration tests", "detail": "Automated coverage of the main layers" },
+      { "name": "Adoption and renaming scripts", "detail": "Automate adapting the codebase to your product" },
+      { "name": "Technical documentation", "detail": "Explains architecture decisions and how to extend the base" }
+    ],
+    "note": "There is no automatic ORM multi-tenancy filter: isolation is applied explicitly in code, via TenantContext and tenant-scoped queries."
+  },
+  "package": {
+    "title": "Two projects, different roles",
+    "starter": {
+      "heading": "starter/",
+      "body": "The generic backend foundation the buyer should copy, rename and adapt to start their own SaaS product.",
+      "items": [
+        "No school-transport domain",
+        "Generic modules",
+        "Adoption scripts",
+        "Documentation",
+        "Tests",
+        "Docker"
+      ]
+    },
+    "referenceApp": {
+      "heading": "reference-app/",
+      "body": "A complete school-transport application built to demonstrate the Starter in a real domain, including backend, frontend, authentication, organizations, permissions and tenant-aware flows.",
+      "items": [
+        "Backend and frontend",
+        "Authentication, organizations and permissions",
+        "Tenant-aware flows"
+      ]
+    },
+    "notice": "reference-app is a demonstration and is not the project the buyer should copy as their main base."
+  },
+  "referenceApp": {
+    "title": "Reference application: school transport",
+    "intro": "The reference application demonstrates the Starter in a real domain, with complete roles and flows:",
+    "items": [
+      "Manager",
+      "Driver",
+      "Guardian",
+      "Student registration",
+      "Relationships",
+      "Pickup and drop-off actions",
+      "Per-organization capabilities",
+      "Data isolation",
+      "Responsive frontend",
+      "Real browser tests"
+    ],
+    "message": "It serves as practical proof of the Starter's adoption and as study material for the architecture."
+  },
+  "audience": {
+    "title": "Who it's for",
+    "forTitle": "Best suited for",
+    "forItems": [
+      "Java developers",
+      "Freelancers",
+      "Agencies",
+      "Startups",
+      "Small software teams",
+      "Professionals with basic to intermediate Java and Spring Boot knowledge"
+    ],
+    "notForTitle": "Not a good fit if you:",
+    "notForItems": [
+      "Are looking for a ready-made application without coding",
+      "Want managed hosting",
+      "Expect custom development included",
+      "Need ready-made billing",
+      "Expect unlimited support",
+      "Want to resell the Starter as a template or boilerplate"
     ]
   },
-  "benefits": {
-    "title": "Why teams will start here",
-    "subtitle": "The unglamorous parts of every SaaS project, already handled — with nothing hidden.",
+  "pricing": {
+    "title": "Founder License",
+    "price": "R$ 497",
+    "priceNote": "One-time payment",
+    "items": [
+      "First 10 buyers",
+      "Use in a single Final Product",
+      "Source code",
+      "Documentation",
+      "Reference application",
+      "1.x line updates for 12 months",
+      "30 days of email support",
+      "7-day guarantee as shown at Hotmart's checkout"
+    ],
+    "cta": "Buy Founder License",
+    "note": "After the first 10 buyers, price and conditions may be updated."
+  },
+  "notIncluded": {
+    "title": "What's not included",
+    "intro": "To set clear expectations before purchase:",
+    "items": [
+      "Hosting",
+      "Deployment performed by LDS Labs",
+      "Custom development",
+      "Meetings or consulting",
+      "Ready-made billing",
+      "Realtime",
+      "Push notifications",
+      "Ready-made mobile app",
+      "Support for the buyer's end users",
+      "Maintenance of the application built by the buyer"
+    ]
+  },
+  "faq": {
+    "title": "Frequently asked questions",
     "items": [
       {
-        "title": "Weeks of setup, gone",
-        "description": "Clone a starter that already made the hard infrastructure calls, and open your first feature file the same day."
+        "question": "What do I get after purchase?",
+        "answer": "You get access to the Starter's source code, the reference application, technical documentation, and 1.x line updates for 12 months."
       },
       {
-        "title": "Business logic first",
-        "description": "Spend day one writing the rules that make your product different, not wiring up a database connection."
+        "question": "Do I need to know how to code?",
+        "answer": "Yes. LDS SaaS Starter is a codebase for developers — it is not a ready-to-use application without programming."
       },
       {
-        "title": "Every decision explained",
-        "description": "Each architectural choice ships with the reasoning behind it, so your team understands the why, not just the how."
+        "question": "Can I use it in commercial projects?",
+        "answer": "Yes, the Founder License authorizes using the code in one commercial Final Product."
       },
       {
-        "title": "Code you keep, not rent",
-        "description": "A starting point you own outright: read it, change it, and grow past it with no vendor lock-in."
+        "question": "Can I use the Starter in multiple projects?",
+        "answer": "Each Founder License authorizes use in a single Final Product. Another project requires another license."
+      },
+      {
+        "question": "Can I modify the code?",
+        "answer": "Yes. The code is yours to copy, rename and adapt to your product."
+      },
+      {
+        "question": "Does the product include a frontend?",
+        "answer": "The main Starter is backend-only. The reference application includes a frontend, used as a demonstration and study material."
+      },
+      {
+        "question": "Does the product include hosting or deployment?",
+        "answer": "No. Hosting and deployment are not included and are the buyer's responsibility."
+      },
+      {
+        "question": "What technologies are used?",
+        "answer": "Java 21, Spring Boot, PostgreSQL, Flyway, Docker and Docker Compose, with JWT RS256 authentication, MFA, RBAC and append-only auditing."
+      },
+      {
+        "question": "How does support work?",
+        "answer": "You get 30 days of email support from the purchase date, for questions about using the Starter."
+      },
+      {
+        "question": "How does the refund work?",
+        "answer": "Refunds follow the 7-day guarantee shown at Hotmart's checkout."
+      },
+      {
+        "question": "Will I receive updates?",
+        "answer": "Yes, 1.x line updates are included for 12 months from the purchase date."
+      },
+      {
+        "question": "Can I resell or share the code?",
+        "answer": "No. Redistributing, reselling or sharing the code as a template or boilerplate is not authorized."
       }
     ]
   },
-  "roadmap": {
-    "title": "Where LDS Labs is headed",
-    "description": "Spring Boot SaaS Starter is the first product built under the LDS Labs name. The same focus on production-ready foundations is planned to extend into more starters, reusable modules, developer tools, templates, and AI-assisted products across different stacks.",
-    "note": "Built in public — this roadmap updates as work progresses.",
-    "statusLabels": {
-      "inProgress": "In progress",
-      "planned": "Planned"
-    },
-    "items": [
-      { "label": "Spring Boot SaaS Starter", "status": "inProgress" },
-      { "label": "Additional language & framework starters", "status": "planned" },
-      { "label": "Reusable modules — auth, billing, tenancy", "status": "planned" },
-      { "label": "Developer tooling & CLIs", "status": "planned" },
-      { "label": "Project templates", "status": "planned" },
-      { "label": "AI-assisted developer tools", "status": "planned" }
+  "about": {
+    "title": "About LDS Labs",
+    "paragraphs": [
+      "LDS Labs builds tools and codebases to help developers, freelancers, agencies and startups create professional applications faster and more securely.",
+      "LDS SaaS Starter was born from real needs found while building Java and Spring Boot applications, bringing structural features together in a reusable, tested base.",
+      "Our goal is to reduce the work required at the start of new projects, so professionals and teams can focus their effort on business rules and the evolution of their own products."
     ]
   },
-  "waitlist": {
-    "title": "Get early access",
-    "description": "Leave your name and email to get early access to the Spring Boot SaaS Starter, plus occasional updates as it's built in public.",
-    "fields": {
-      "name": { "label": "Name", "placeholder": "Your name" },
-      "email": { "label": "Email", "placeholder": "you@company.com" },
-      "betaInterest": { "label": "I'd like to take part in the beta program" }
-    },
-    "submitLabel": "Request early access",
-    "submittingLabel": "Sending…",
-    "successTitle": "You're on the list!",
-    "successMessage": "We'll keep you updated as development progresses.",
-    "localNoticeMessage": "Early access isn't open yet. This form isn't connected to a live service, so nothing was submitted — please check back soon.",
-    "validationErrorMessage": "We couldn't submit your request. Please check your name and email and try again.",
-    "errorMessage": "Something went wrong sending your request. Please try again in a moment.",
-    "privacyNote": "No spam. Only product updates and early access invitations.",
-    "errors": {
-      "name": "Please enter your name.",
-      "email": "Please enter a valid email address."
-    }
-  },
   "footer": {
-    "tagline": "Developer products built to help you ship faster.",
-    "products": "Products",
-    "roadmap": "Roadmap",
+    "tagline": "A backend foundation for SaaS with Java and Spring Boot.",
+    "products": "Product",
     "github": "GitHub",
     "contact": "Contact",
     "privacy": "Privacy",

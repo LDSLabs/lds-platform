@@ -48,7 +48,12 @@ function Header() {
           </ul>
           <div className={styles.navActions}>
             <LanguageSwitcher />
-            <Button href={resolveHref(headerCta.href)} variant="primary" className={styles.cta} onClick={closeMenu}>
+            <Button
+              href={resolveHref(headerCta.href)}
+              variant="primary"
+              className={styles.cta}
+              onClick={closeMenu}
+            >
               {t('nav.cta')}
             </Button>
           </div>

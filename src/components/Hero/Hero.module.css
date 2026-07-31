@@ -23,29 +23,6 @@
   max-width: 620px;
 }
 
-.productHighlight {
-  display: flex;
-  align-items: baseline;
-  gap: var(--space-3);
-  padding: var(--space-3) var(--space-5);
-  background: var(--color-bg-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-}
-
-.productLabel {
-  font-size: var(--font-size-xs);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--color-text-dim);
-}
-
-.productName {
-  font-size: var(--font-size-lg);
-  font-weight: 600;
-  color: var(--color-text);
-}
-
 .actions {
   display: flex;
   flex-wrap: wrap;
@@ -53,19 +30,10 @@
   margin-top: var(--space-2);
 }
 
-.credibilityList {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2) var(--space-6);
-  margin-top: var(--space-6);
-  padding-top: var(--space-5);
-  border-top: 1px solid var(--color-border);
-  width: 100%;
-}
-
-.credibilityItem {
-  font-size: var(--font-size-xs);
+.versionNote {
+  margin-top: var(--space-1);
   color: var(--color-text-dim);
+  font-size: var(--font-size-xs);
   letter-spacing: 0.01em;
 }
 

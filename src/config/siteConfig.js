@@ -22,9 +22,14 @@ export const siteConfig = {
   // Real contact mailbox.
   contactEmail: 'contato@ldshome.com.br',
 
-  // Formspree endpoint for the waitlist form. While this is falsy,
-  // WaitlistForm runs in local-only mode: it still validates input but
-  // never submits anywhere and never claims data was saved.
+  // Hotmart checkout for the LDS SaaS Starter Founder License. Every
+  // commercial CTA on the site (header, hero, pricing) reads from this
+  // single value — no component should hardcode the URL directly.
+  checkoutUrl: 'https://pay.hotmart.com/I106968388S',
+
+  // Formspree endpoint used by the (currently removed) waitlist form.
+  // Kept here, unused, since the Formspree project itself is still a live
+  // external account/config this codebase doesn't own the lifecycle of.
   formEndpoint: 'https://formspree.io/f/xbdngdlq',
 
   // TODO(later): set to the analytics provider's site/property id once

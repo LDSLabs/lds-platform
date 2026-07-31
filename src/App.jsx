@@ -1,10 +1,15 @@
 import { useTranslation } from 'react-i18next'
 import Header from './components/Header/Header.jsx'
 import Hero from './components/Hero/Hero.jsx'
-import Product from './components/Product/Product.jsx'
-import Benefits from './components/Benefits/Benefits.jsx'
-import Roadmap from './components/Roadmap/Roadmap.jsx'
-import WaitlistForm from './components/WaitlistForm/WaitlistForm.jsx'
+import Problem from './components/Problem/Problem.jsx'
+import Features from './components/Features/Features.jsx'
+import Package from './components/Package/Package.jsx'
+import ReferenceApp from './components/ReferenceApp/ReferenceApp.jsx'
+import Audience from './components/Audience/Audience.jsx'
+import Pricing from './components/Pricing/Pricing.jsx'
+import NotIncluded from './components/NotIncluded/NotIncluded.jsx'
+import Faq from './components/Faq/Faq.jsx'
+import About from './components/About/About.jsx'
 import Footer from './components/Footer/Footer.jsx'
 import PrivacyPolicy from './pages/PrivacyPolicy/PrivacyPolicy.jsx'
 import { isPrivacyRoute } from './utils/routing.js'
@@ -25,10 +30,15 @@ function App() {
         ) : (
           <>
             <Hero />
-            <Product />
-            <Benefits />
-            <Roadmap />
-            <WaitlistForm />
+            <Problem />
+            <Features />
+            <Package />
+            <ReferenceApp />
+            <Audience />
+            <Pricing />
+            <NotIncluded />
+            <Faq />
+            <About />
           </>
         )}
       </main>

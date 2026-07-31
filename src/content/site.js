@@ -20,10 +20,15 @@ export const site = {
 // `key` maps to a translation under the `nav` namespace (src/locales/*.json).
 export const navLinks = [
   { key: 'product', href: '#product' },
-  { key: 'benefits', href: '#benefits' },
-  { key: 'waitlist', href: '#waitlist' },
+  { key: 'features', href: '#features' },
+  { key: 'package', href: '#package' },
+  { key: 'pricing', href: '#pricing' },
+  { key: 'faq', href: '#faq' },
+  { key: 'about', href: '#about' },
 ];
 
+// The header's primary CTA sends visitors straight to the Hotmart
+// checkout — it starts the purchase, not an in-page anchor.
 export const headerCta = {
-  href: '#waitlist',
+  href: siteConfig.checkoutUrl,
 };
