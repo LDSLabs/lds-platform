@@ -523,6 +523,577 @@
       }
     }
   },
+  "terms": {
+    "metaTitle": "Termos de Uso e Compra | {{brand}}",
+    "metaDescription": "Termos aplicáveis ao uso do site, à compra, à entrega e à licença do LDS SaaS Starter.",
+    "title": "Termos de Uso e Compra",
+    "effectiveDateLabel": "Data de vigência",
+    "effectiveDate": "31 de julho de 2026",
+    "intro": [
+      "Estes Termos de Uso e Compra regulam o acesso ao site ldshome.com.br, a apresentação, aquisição e entrega dos produtos digitais oferecidos pela {{brand}} e o relacionamento comercial decorrente da compra.",
+      "Ao utilizar o site ou adquirir um produto, você declara ter lido e compreendido estes Termos, a Política de Privacidade, as condições exibidas na página de oferta e, quando aplicável, a licença entregue com o produto."
+    ],
+    "backToHome": "Voltar para o início",
+    "sections": {
+      "whoWeAre": {
+        "title": "1. Quem somos",
+        "groups": [
+          {
+            "body": "O site e os produtos são oferecidos por Bruno Gilberto da Silva, atuando sob a marca {{brand}}."
+          },
+          {
+            "body": "A {{brand}} desenvolve e comercializa softwares, bases de código, documentação e ferramentas destinadas principalmente a desenvolvedores e profissionais de tecnologia."
+          }
+        ]
+      },
+      "scope": {
+        "title": "2. Escopo destes Termos",
+        "groups": [
+          {
+            "intro": "Estes Termos regulam:",
+            "items": [
+              "O uso do site",
+              "A apresentação das ofertas",
+              "O processo de compra",
+              "A entrega do produto",
+              "O acesso a arquivos, atualizações e materiais privados",
+              "O suporte comercial e técnico incluído",
+              "Reembolsos, chargebacks e revogação de acesso"
+            ]
+          },
+          {
+            "body": "Os direitos específicos de utilização do código-fonte são definidos pela licença entregue com o produto."
+          }
+        ]
+      },
+      "product": {
+        "title": "3. O LDS SaaS Starter",
+        "groups": [
+          {
+            "body": "O LDS SaaS Starter é uma fundação backend de código-fonte destinada a ajudar desenvolvedores a iniciar aplicações SaaS com Java e Spring Boot."
+          },
+          {
+            "intro": "O pacote poderá incluir, conforme a versão e a oferta adquirida:",
+            "items": [
+              "Projeto Starter backend",
+              "Aplicação de referência",
+              "Código-fonte",
+              "Documentação técnica",
+              "Scripts",
+              "Configurações",
+              "Arquivos de licença",
+              "Materiais de apoio",
+              "Atualizações disponibilizadas durante o período aplicável"
+            ]
+          },
+          {
+            "body": "O Starter não é uma aplicação pronta para usuários finais e exige conhecimento técnico para instalação, configuração, adaptação, manutenção e uso."
+          },
+          {
+            "body": "A descrição válida do conteúdo adquirido será aquela exibida na página de oferta no momento da compra."
+          }
+        ]
+      },
+      "technicalRequirements": {
+        "title": "4. Requisitos técnicos",
+        "groups": [
+          {
+            "intro": "O comprador reconhece que:",
+            "items": [
+              "O produto é destinado a pessoas com conhecimento em desenvolvimento de software",
+              "É necessário conhecimento de Java e Spring Boot",
+              "Poderão ser necessários conhecimentos de PostgreSQL, Docker, Git, segurança de aplicações e infraestrutura",
+              "Ambientes, dependências e ferramentas de terceiros poderão ter requisitos próprios",
+              "Adaptações serão necessárias para transformar a base em um produto final"
+            ]
+          },
+          {
+            "body": "A ausência desses conhecimentos não caracteriza, por si só, defeito no produto."
+          }
+        ]
+      },
+      "purchasePayment": {
+        "title": "5. Compra e processamento do pagamento",
+        "groups": [
+          {
+            "body": "A compra é processada pela Hotmart."
+          },
+          {
+            "intro": "A Hotmart poderá ser responsável por:",
+            "items": [
+              "Checkout",
+              "Processamento do pagamento",
+              "Parcelamento",
+              "Antifraude",
+              "Confirmação da transação",
+              "Emissão de comprovantes",
+              "Disponibilização inicial dos arquivos",
+              "Processamento de solicitações de reembolso"
+            ]
+          },
+          {
+            "body": "As formas de pagamento, número de parcelas, taxas, moeda e condições finais serão aquelas exibidas no checkout."
+          },
+          {
+            "body": "A {{brand}} não recebe nem armazena os dados completos do cartão utilizado pelo comprador."
+          },
+          {
+            "body": "A compra somente será considerada concluída após a confirmação do pagamento."
+          }
+        ]
+      },
+      "founderOffer": {
+        "title": "6. Preço e oferta Founder",
+        "groups": [
+          {
+            "body": "A Founder License possui as condições e o preço exibidos na página comercial e no checkout no momento da compra."
+          },
+          {
+            "body": "A referência aos \"primeiros 10 compradores\" representa uma condição comercial limitada."
+          },
+          {
+            "intro": "Após o encerramento dessa condição:",
+            "items": [
+              "O preço poderá ser alterado",
+              "Os benefícios poderão ser revistos",
+              "Novas edições ou licenças poderão ser oferecidas",
+              "Compradores anteriores manterão os direitos concedidos pela licença que adquiriram"
+            ]
+          },
+          {
+            "body": "Não são utilizados contadores falsos de vendas ou de disponibilidade."
+          }
+        ]
+      },
+      "delivery": {
+        "title": "7. Entrega",
+        "groups": [
+          {
+            "intro": "Após a confirmação da compra, o produto poderá ser entregue por:",
+            "items": [
+              "Área de membros da Hotmart",
+              "Download de arquivo",
+              "E-mail",
+              "Acesso a repositório privado",
+              "Outro meio informado na oferta ou nas instruções de entrega"
+            ]
+          },
+          {
+            "intro": "O comprador é responsável por:",
+            "items": [
+              "Utilizar um e-mail válido",
+              "Manter acesso ao e-mail informado",
+              "Guardar os arquivos baixados",
+              "Realizar cópias de segurança",
+              "Proteger credenciais e links privados",
+              "Comunicar problemas de acesso dentro de prazo razoável"
+            ]
+          },
+          {
+            "body": "A entrega inicial não garante que o produto permanecerá hospedado indefinidamente na mesma plataforma."
+          }
+        ]
+      },
+      "founderLicense": {
+        "title": "8. Founder License",
+        "groups": [
+          {
+            "body": "A compra não transfere a propriedade intelectual do LDS SaaS Starter."
+          },
+          {
+            "body": "O comprador recebe uma licença de utilização nos limites definidos no documento Founder License entregue com o produto."
+          },
+          {
+            "intro": "De forma resumida, a Founder License permite:",
+            "items": [
+              "Utilizar e modificar o código",
+              "Criar um único Produto Final comercial",
+              "Utilizar a licença em produto próprio ou em um produto desenvolvido para um cliente",
+              "Hospedar o Produto Final",
+              "Cobrar dos usuários do Produto Final",
+              "Permitir acesso da equipe diretamente envolvida no projeto, sujeita à confidencialidade"
+            ]
+          },
+          {
+            "body": "A descrição acima é apenas um resumo. O documento de licença entregue com o produto contém as condições completas."
+          },
+          {
+            "body": "Em caso de conflito sobre o uso do código-fonte, prevalece a Founder License."
+          }
+        ]
+      },
+      "prohibitedUses": {
+        "title": "9. Usos proibidos",
+        "groups": [
+          {
+            "intro": "É proibido, salvo autorização expressa por escrito:",
+            "items": [
+              "Redistribuir o Starter",
+              "Publicar o código-fonte em repositório público",
+              "Compartilhar o pacote com terceiros",
+              "Vender, doar ou sublicenciar o código como template, boilerplate, starter kit ou produto semelhante",
+              "Utilizar uma única licença em vários Produtos Finais independentes",
+              "Extrair módulos para revenda ou redistribuição",
+              "Remover ou falsificar identificadores de licença",
+              "Permitir que pessoas não autorizadas acessem arquivos privados",
+              "Utilizar o produto para violar direitos de terceiros ou a legislação"
+            ]
+          },
+          {
+            "body": "O desenvolvimento de um Produto Final baseado no Starter não autoriza a redistribuição do próprio Starter."
+          }
+        ]
+      },
+      "updates": {
+        "title": "10. Atualizações",
+        "groups": [
+          {
+            "body": "A Founder License inclui atualizações da linha 1.x pelo período de 12 meses, contado conforme as condições da licença e da compra."
+          },
+          {
+            "intro": "As atualizações poderão incluir:",
+            "items": [
+              "Correções",
+              "Melhorias",
+              "Alterações de documentação",
+              "Ajustes de compatibilidade",
+              "Aprimoramentos de segurança"
+            ]
+          },
+          {
+            "intro": "A {{brand}} não garante:",
+            "items": [
+              "Frequência mínima de atualizações",
+              "Implementação de funcionalidades específicas",
+              "Compatibilidade permanente com versões futuras de terceiros",
+              "Lançamento de versões 2.x",
+              "Inclusão gratuita de novos produtos ou módulos independentes"
+            ]
+          },
+          {
+            "body": "O comprador poderá continuar utilizando perpetuamente a versão adquirida, observadas as condições da licença."
+          }
+        ]
+      },
+      "support": {
+        "title": "11. Suporte",
+        "groups": [
+          {
+            "body": "A Founder License inclui 30 dias de suporte por e-mail."
+          },
+          {
+            "intro": "O suporte cobre, dentro de limites razoáveis:",
+            "items": [
+              "Dúvidas de instalação",
+              "Configuração inicial",
+              "Esclarecimentos sobre a documentação",
+              "Reprodução de possíveis defeitos do Starter",
+              "Orientação sobre recursos existentes"
+            ]
+          },
+          {
+            "intro": "O suporte não inclui:",
+            "items": [
+              "Desenvolvimento personalizado",
+              "Reuniões",
+              "Consultoria",
+              "Implementação das regras de negócio do comprador",
+              "Deploy realizado pela {{brand}}",
+              "Administração de servidores",
+              "Integrações específicas",
+              "Revisão completa de código",
+              "Suporte aos usuários finais do comprador",
+              "Manutenção do Produto Final criado pelo comprador"
+            ]
+          },
+          {
+            "body": "O contato de suporte é:"
+          },
+          {
+            "body": "O envio de uma solicitação não garante resolução imediata ou dentro de prazo específico, salvo obrigação legal aplicável."
+          }
+        ]
+      },
+      "refundWithdrawal": {
+        "title": "12. Reembolso e direito de arrependimento",
+        "groups": [
+          {
+            "body": "A oferta atual possui prazo de garantia de 7 dias, conforme exibido no checkout da Hotmart e observado o direito de arrependimento previsto na legislação aplicável."
+          },
+          {
+            "body": "O pedido deve ser apresentado por meio dos canais disponibilizados pela Hotmart ou pelo canal informado ao comprador."
+          },
+          {
+            "intro": "O processamento financeiro e o prazo de devolução poderão depender:",
+            "items": [
+              "Da Hotmart",
+              "Do meio de pagamento",
+              "Da instituição financeira",
+              "Das regras aplicáveis à transação"
+            ]
+          },
+          {
+            "body": "Nada nestes Termos limita direitos obrigatórios assegurados ao consumidor pela legislação aplicável."
+          }
+        ]
+      },
+      "refundEffects": {
+        "title": "13. Efeitos do reembolso ou chargeback",
+        "groups": [
+          {
+            "intro": "Quando um reembolso, cancelamento ou chargeback for confirmado:",
+            "items": [
+              "A licença será revogada",
+              "O comprador deverá interromper o uso do Starter",
+              "O comprador deverá excluir as cópias sob seu controle",
+              "O acesso a atualizações poderá ser removido",
+              "O acesso a repositórios e materiais privados poderá ser encerrado",
+              "O suporte será encerrado",
+              "A {{brand}} poderá manter registros mínimos da transação e da revogação para cumprir obrigações legais e proteger seus direitos"
+            ]
+          },
+          {
+            "body": "O reembolso não autoriza a continuidade do uso, distribuição ou exploração do código."
+          },
+          {
+            "body": "Essas consequências não afastam outros direitos obrigatórios previstos em lei."
+          }
+        ]
+      },
+      "buyerResponsibilities": {
+        "title": "14. Responsabilidades do comprador",
+        "groups": [
+          {
+            "intro": "O comprador é responsável por:",
+            "items": [
+              "Avaliar se o produto atende às suas necessidades",
+              "Manter ambiente técnico adequado",
+              "Proteger credenciais, tokens, segredos e arquivos",
+              "Adaptar e testar o código antes de uso real",
+              "Revisar configurações de segurança",
+              "Manter dependências atualizadas",
+              "Realizar backups",
+              "Cumprir obrigações legais relativas ao próprio Produto Final",
+              "Proteger os dados dos próprios usuários",
+              "Obter licenças e autorizações necessárias",
+              "Não utilizar dados ou segredos reais em solicitações de suporte"
+            ]
+          },
+          {
+            "body": "A {{brand}} não opera o Produto Final construído pelo comprador."
+          }
+        ]
+      },
+      "securityProduction": {
+        "title": "15. Segurança e uso em produção",
+        "groups": [
+          {
+            "body": "O Starter inclui recursos estruturais de segurança, mas nenhum software pode ser considerado absolutamente seguro."
+          },
+          {
+            "intro": "Antes de utilizar o código em produção, o comprador deve:",
+            "items": [
+              "Revisar as configurações",
+              "Substituir segredos e credenciais",
+              "Configurar HTTPS",
+              "Configurar ambientes",
+              "Revisar permissões",
+              "Testar os fluxos aplicáveis",
+              "Configurar backups e monitoramento",
+              "Acompanhar atualizações de dependências",
+              "Realizar as avaliações de segurança adequadas ao próprio contexto"
+            ]
+          },
+          {
+            "body": "A {{brand}} não garante que a configuração padrão seja suficiente para todos os cenários, setores ou requisitos regulatórios."
+          }
+        ]
+      },
+      "thirdPartyComponents": {
+        "title": "16. Componentes de terceiros",
+        "groups": [
+          {
+            "body": "O produto poderá utilizar bibliotecas, frameworks, ferramentas e outros componentes de terceiros."
+          },
+          {
+            "body": "Esses componentes permanecem sujeitos às próprias licenças, termos, políticas e ciclos de manutenção."
+          },
+          {
+            "body": "A Founder License da {{brand}} não substitui nem altera as licenças dos componentes de terceiros."
+          },
+          {
+            "body": "O comprador é responsável por analisar obrigações de terceiros aplicáveis à distribuição e ao uso do próprio Produto Final."
+          }
+        ]
+      },
+      "intellectualProperty": {
+        "title": "17. Propriedade intelectual",
+        "groups": [
+          {
+            "body": "A marca {{brand}}, o nome LDS SaaS Starter, a documentação original, os materiais comerciais e o código licenciado permanecem protegidos pela legislação aplicável."
+          },
+          {
+            "intro": "A compra não autoriza:",
+            "items": [
+              "Registrar marcas confundíveis",
+              "Apresentar-se como autor do Starter",
+              "Remover avisos obrigatórios",
+              "Utilizar a identidade da {{brand}} para sugerir parceria, certificação ou endosso inexistente"
+            ]
+          },
+          {
+            "body": "A propriedade intelectual criada exclusivamente pelo comprador para as regras de negócio de seu Produto Final continuará pertencendo ao comprador, sem prejuízo dos direitos preexistentes da {{brand}} sobre o Starter."
+          }
+        ]
+      },
+      "availabilityChanges": {
+        "title": "18. Disponibilidade e alterações",
+        "groups": [
+          {
+            "intro": "A {{brand}} poderá:",
+            "items": [
+              "Corrigir o site",
+              "Atualizar a documentação",
+              "Alterar a apresentação comercial",
+              "Substituir canais de entrega",
+              "Alterar fornecedores técnicos",
+              "Descontinuar ofertas futuras",
+              "Criar novas edições e licenças"
+            ]
+          },
+          {
+            "body": "Alterações futuras na oferta não reduzem retroativamente os direitos já concedidos ao comprador pela licença adquirida."
+          },
+          {
+            "body": "A {{brand}} poderá realizar interrupções temporárias necessárias para manutenção, segurança ou migração."
+          }
+        ]
+      },
+      "suspensionTermination": {
+        "title": "19. Suspensão e encerramento de acesso",
+        "groups": [
+          {
+            "intro": "O acesso a materiais privados poderá ser suspenso ou encerrado quando houver indícios razoáveis de:",
+            "items": [
+              "Fraude",
+              "Chargeback",
+              "Reembolso confirmado",
+              "Compartilhamento não autorizado",
+              "Redistribuição",
+              "Violação da licença",
+              "Ataque ou abuso contra os sistemas",
+              "Exigência legal"
+            ]
+          },
+          {
+            "body": "Quando cabível, o comprador poderá entrar em contato para esclarecer a situação."
+          },
+          {
+            "body": "A suspensão de acesso não revoga direitos obrigatórios assegurados pela legislação."
+          }
+        ]
+      },
+      "liabilityLimitation": {
+        "title": "20. Limitação de responsabilidade",
+        "groups": [
+          {
+            "intro": "Na extensão permitida pela legislação aplicável, a {{brand}} não será responsável por prejuízos decorrentes exclusivamente:",
+            "items": [
+              "De modificações realizadas pelo comprador",
+              "De configurações inadequadas",
+              "De credenciais expostas pelo comprador",
+              "De infraestrutura de terceiros",
+              "De indisponibilidade de fornecedores externos",
+              "Do uso do código sem testes adequados",
+              "De obrigações assumidas pelo comprador perante seus próprios clientes",
+              "De violações legais praticadas no Produto Final do comprador"
+            ]
+          },
+          {
+            "body": "Esta seção não exclui responsabilidades que não possam ser afastadas por lei, nem limita direitos obrigatórios do consumidor."
+          }
+        ]
+      },
+      "privacySection": {
+        "title": "21. Privacidade",
+        "groups": [
+          {
+            "body": "O tratamento de dados pessoais relacionado ao site, compra, suporte, licença e acesso está descrito na Política de Privacidade:"
+          },
+          {
+            "body": "A Hotmart também trata dados de acordo com seus próprios termos e política de privacidade."
+          }
+        ]
+      },
+      "communications": {
+        "title": "22. Comunicações",
+        "groups": [
+          {
+            "intro": "Comunicações relacionadas a:",
+            "items": [
+              "Compra",
+              "Entrega",
+              "Licença",
+              "Suporte",
+              "Segurança",
+              "Atualizações",
+              "Alteração relevante destes Termos"
+            ],
+            "note": "Poderão ser enviadas ao endereço de e-mail utilizado na compra ou informado pelo comprador."
+          },
+          {
+            "body": "O comprador deve manter seus dados de contato atualizados."
+          }
+        ]
+      },
+      "changes": {
+        "title": "23. Alterações destes Termos",
+        "groups": [
+          {
+            "intro": "Estes Termos poderão ser atualizados para refletir:",
+            "items": [
+              "Mudanças nos produtos",
+              "Novos fornecedores",
+              "Alterações operacionais",
+              "Requisitos legais",
+              "Melhorias de clareza"
+            ]
+          },
+          {
+            "body": "A versão aplicável à compra será preservada nos registros comerciais quando necessário."
+          },
+          {
+            "body": "Mudanças relevantes serão indicadas pela atualização da data de vigência."
+          }
+        ]
+      },
+      "governingLaw": {
+        "title": "24. Lei aplicável e solução de conflitos",
+        "groups": [
+          {
+            "body": "Estes Termos são regidos pelas leis da República Federativa do Brasil."
+          },
+          {
+            "body": "Nada nestes Termos limita direitos ou regras de competência territorial que sejam obrigatórios pela legislação de proteção ao consumidor."
+          },
+          {
+            "body": "Antes de iniciar uma disputa formal, as partes são incentivadas a tentar uma solução pelo canal:"
+          },
+          {
+            "body": "Não sendo possível uma solução consensual, será competente o foro definido pela legislação aplicável."
+          }
+        ]
+      },
+      "contact": {
+        "title": "25. Contato",
+        "groups": [
+          {
+            "body": "Dúvidas sobre estes Termos, a compra ou o produto podem ser enviadas para {{brand}} (Bruno Gilberto da Silva, atuando sob a marca {{brand}}):"
+          }
+        ]
+      }
+    }
+  },
   "languageSwitcher": {
     "label": "Idioma",
     "en": "English",

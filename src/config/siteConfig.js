@@ -40,7 +40,7 @@ export const siteConfig = {
   // Path to the in-app Privacy Policy page (see src/pages/PrivacyPolicy).
   privacyUrl: '/privacy',
 
-  // TODO(later): set once a real terms of service page exists. Leave
-  // `null` to keep the footer's "Terms" item non-clickable.
-  termsUrl: null,
+  // Path to the in-app Terms of Use and Purchase page (see
+  // src/pages/TermsOfUse).
+  termsUrl: '/terms',
 };

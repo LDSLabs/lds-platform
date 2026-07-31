@@ -523,6 +523,577 @@
       }
     }
   },
+  "terms": {
+    "metaTitle": "Terms of Use and Purchase | {{brand}}",
+    "metaDescription": "Terms governing the website, purchase, delivery and licensing of the LDS SaaS Starter.",
+    "title": "Terms of Use and Purchase",
+    "effectiveDateLabel": "Effective date",
+    "effectiveDate": "July 31, 2026",
+    "intro": [
+      "These Terms of Use and Purchase govern access to the ldshome.com.br website, the presentation, acquisition and delivery of the digital products offered by {{brand}}, and the commercial relationship arising from the purchase.",
+      "By using the website or purchasing a product, you declare that you have read and understood these Terms, the Privacy Policy, the conditions shown on the offer page and, where applicable, the license delivered with the product."
+    ],
+    "backToHome": "Back to home",
+    "sections": {
+      "whoWeAre": {
+        "title": "1. Who we are",
+        "groups": [
+          {
+            "body": "The website and products are offered by Bruno Gilberto da Silva, operating under the {{brand}} brand."
+          },
+          {
+            "body": "{{brand}} develops and sells software, codebases, documentation and tools intended mainly for developers and technology professionals."
+          }
+        ]
+      },
+      "scope": {
+        "title": "2. Scope of these Terms",
+        "groups": [
+          {
+            "intro": "These Terms govern:",
+            "items": [
+              "Use of the website",
+              "Presentation of the offers",
+              "The purchase process",
+              "Delivery of the product",
+              "Access to files, updates and private materials",
+              "The commercial and technical support included",
+              "Refunds, chargebacks and revocation of access"
+            ]
+          },
+          {
+            "body": "The specific rights to use the source code are defined by the license delivered with the product."
+          }
+        ]
+      },
+      "product": {
+        "title": "3. LDS SaaS Starter",
+        "groups": [
+          {
+            "body": "LDS SaaS Starter is a source-code backend foundation intended to help developers start SaaS applications with Java and Spring Boot."
+          },
+          {
+            "intro": "Depending on the version and offer purchased, the package may include:",
+            "items": [
+              "Backend Starter project",
+              "Reference application",
+              "Source code",
+              "Technical documentation",
+              "Scripts",
+              "Configurations",
+              "License files",
+              "Supporting materials",
+              "Updates made available during the applicable period"
+            ]
+          },
+          {
+            "body": "The Starter is not a ready-to-use application for end users and requires technical knowledge to install, configure, adapt, maintain and use."
+          },
+          {
+            "body": "The valid description of the purchased content is the one shown on the offer page at the time of purchase."
+          }
+        ]
+      },
+      "technicalRequirements": {
+        "title": "4. Technical requirements",
+        "groups": [
+          {
+            "intro": "The buyer acknowledges that:",
+            "items": [
+              "The product is intended for people with software development knowledge",
+              "Knowledge of Java and Spring Boot is required",
+              "Knowledge of PostgreSQL, Docker, Git, application security and infrastructure may be required",
+              "Environments, dependencies and third-party tools may have their own requirements",
+              "Adaptations will be necessary to turn the base into a final product"
+            ]
+          },
+          {
+            "body": "The absence of this knowledge does not, by itself, constitute a defect in the product."
+          }
+        ]
+      },
+      "purchasePayment": {
+        "title": "5. Purchase and payment processing",
+        "groups": [
+          {
+            "body": "The purchase is processed by Hotmart."
+          },
+          {
+            "intro": "Hotmart may be responsible for:",
+            "items": [
+              "Checkout",
+              "Payment processing",
+              "Installments",
+              "Anti-fraud checks",
+              "Transaction confirmation",
+              "Issuing receipts",
+              "Initial delivery of the files",
+              "Processing refund requests"
+            ]
+          },
+          {
+            "body": "Payment methods, number of installments, fees, currency and final conditions are those shown at checkout."
+          },
+          {
+            "body": "{{brand}} does not receive or store the full card data used by the buyer."
+          },
+          {
+            "body": "The purchase is only considered complete after payment confirmation."
+          }
+        ]
+      },
+      "founderOffer": {
+        "title": "6. Price and Founder offer",
+        "groups": [
+          {
+            "body": "The Founder License has the conditions and price shown on the commercial page and at checkout at the time of purchase."
+          },
+          {
+            "body": "The reference to the \"first 10 buyers\" represents a limited commercial condition."
+          },
+          {
+            "intro": "After that condition ends:",
+            "items": [
+              "The price may be changed",
+              "The benefits may be revised",
+              "New editions or licenses may be offered",
+              "Earlier buyers will keep the rights granted by the license they purchased"
+            ]
+          },
+          {
+            "body": "No false sales or availability counters are used."
+          }
+        ]
+      },
+      "delivery": {
+        "title": "7. Delivery",
+        "groups": [
+          {
+            "intro": "After the purchase is confirmed, the product may be delivered through:",
+            "items": [
+              "Hotmart's members area",
+              "File download",
+              "Email",
+              "Access to a private repository",
+              "Another means stated in the offer or delivery instructions"
+            ]
+          },
+          {
+            "intro": "The buyer is responsible for:",
+            "items": [
+              "Using a valid email address",
+              "Keeping access to the email address provided",
+              "Keeping the downloaded files",
+              "Making backup copies",
+              "Protecting credentials and private links",
+              "Reporting access problems within a reasonable time"
+            ]
+          },
+          {
+            "body": "Initial delivery does not guarantee that the product will remain hosted indefinitely on the same platform."
+          }
+        ]
+      },
+      "founderLicense": {
+        "title": "8. Founder License",
+        "groups": [
+          {
+            "body": "The purchase does not transfer the intellectual property of LDS SaaS Starter."
+          },
+          {
+            "body": "The buyer receives a license to use the product within the limits defined in the Founder License document delivered with the product."
+          },
+          {
+            "intro": "In summary, the Founder License allows the buyer to:",
+            "items": [
+              "Use and modify the code",
+              "Create a single commercial End Product",
+              "Use the license in their own product or in a product developed for a client",
+              "Host the End Product",
+              "Charge the End Product's users",
+              "Grant access to the team directly involved in the project, subject to confidentiality"
+            ]
+          },
+          {
+            "body": "The description above is only a summary. The license document delivered with the product contains the complete conditions."
+          },
+          {
+            "body": "In the event of a conflict over the use of the source code, the Founder License prevails."
+          }
+        ]
+      },
+      "prohibitedUses": {
+        "title": "9. Prohibited uses",
+        "groups": [
+          {
+            "intro": "Unless expressly authorized in writing, it is prohibited to:",
+            "items": [
+              "Redistribute the Starter",
+              "Publish the source code in a public repository",
+              "Share the package with third parties",
+              "Sell, give away or sublicense the code as a template, boilerplate, starter kit or similar product",
+              "Use a single license across multiple independent End Products",
+              "Extract modules for resale or redistribution",
+              "Remove or falsify license identifiers",
+              "Allow unauthorized people to access private files",
+              "Use the product to violate third-party rights or applicable law"
+            ]
+          },
+          {
+            "body": "Building an End Product based on the Starter does not authorize redistributing the Starter itself."
+          }
+        ]
+      },
+      "updates": {
+        "title": "10. Updates",
+        "groups": [
+          {
+            "body": "The Founder License includes 1.x line updates for a period of 12 months, counted according to the license and purchase conditions."
+          },
+          {
+            "intro": "Updates may include:",
+            "items": [
+              "Fixes",
+              "Improvements",
+              "Documentation changes",
+              "Compatibility adjustments",
+              "Security enhancements"
+            ]
+          },
+          {
+            "intro": "{{brand}} does not guarantee:",
+            "items": [
+              "A minimum frequency of updates",
+              "Implementation of specific features",
+              "Permanent compatibility with future third-party versions",
+              "The release of 2.x versions",
+              "Free inclusion of new, independent products or modules"
+            ]
+          },
+          {
+            "body": "The buyer may continue using the purchased version indefinitely, subject to the license conditions."
+          }
+        ]
+      },
+      "support": {
+        "title": "11. Support",
+        "groups": [
+          {
+            "body": "The Founder License includes 30 days of email support."
+          },
+          {
+            "intro": "Within reasonable limits, support covers:",
+            "items": [
+              "Installation questions",
+              "Initial configuration",
+              "Clarifications about the documentation",
+              "Reproducing possible defects in the Starter",
+              "Guidance on existing features"
+            ]
+          },
+          {
+            "intro": "Support does not include:",
+            "items": [
+              "Custom development",
+              "Meetings",
+              "Consulting",
+              "Implementing the buyer's business rules",
+              "Deployment performed by {{brand}}",
+              "Server administration",
+              "Specific integrations",
+              "Full code review",
+              "Support for the buyer's end users",
+              "Maintenance of the End Product built by the buyer"
+            ]
+          },
+          {
+            "body": "The support contact is:"
+          },
+          {
+            "body": "Submitting a request does not guarantee an immediate resolution or one within a specific timeframe, except where required by applicable law."
+          }
+        ]
+      },
+      "refundWithdrawal": {
+        "title": "12. Refund and right of withdrawal",
+        "groups": [
+          {
+            "body": "The current offer has a 7-day guarantee period, as shown at Hotmart's checkout and observing the right of withdrawal provided for under applicable law."
+          },
+          {
+            "body": "The request must be submitted through the channels made available by Hotmart or the channel provided to the buyer."
+          },
+          {
+            "intro": "Financial processing and the refund timeframe may depend on:",
+            "items": [
+              "Hotmart",
+              "The payment method",
+              "The financial institution",
+              "The rules applicable to the transaction"
+            ]
+          },
+          {
+            "body": "Nothing in these Terms limits mandatory rights granted to consumers under applicable law."
+          }
+        ]
+      },
+      "refundEffects": {
+        "title": "13. Effects of a refund or chargeback",
+        "groups": [
+          {
+            "intro": "When a refund, cancellation or chargeback is confirmed:",
+            "items": [
+              "The license will be revoked",
+              "The buyer must stop using the Starter",
+              "The buyer must delete the copies under their control",
+              "Access to updates may be removed",
+              "Access to repositories and private materials may be terminated",
+              "Support will end",
+              "{{brand}} may keep minimal records of the transaction and the revocation to comply with legal obligations and protect its rights"
+            ]
+          },
+          {
+            "body": "A refund does not authorize continued use, distribution or exploitation of the code."
+          },
+          {
+            "body": "These consequences do not set aside other mandatory rights provided for by law."
+          }
+        ]
+      },
+      "buyerResponsibilities": {
+        "title": "14. Buyer responsibilities",
+        "groups": [
+          {
+            "intro": "The buyer is responsible for:",
+            "items": [
+              "Assessing whether the product meets their needs",
+              "Maintaining a suitable technical environment",
+              "Protecting credentials, tokens, secrets and files",
+              "Adapting and testing the code before real use",
+              "Reviewing security configurations",
+              "Keeping dependencies up to date",
+              "Performing backups",
+              "Complying with legal obligations related to their own End Product",
+              "Protecting their own users' data",
+              "Obtaining the necessary licenses and authorizations",
+              "Not using real data or secrets in support requests"
+            ]
+          },
+          {
+            "body": "{{brand}} does not operate the End Product built by the buyer."
+          }
+        ]
+      },
+      "securityProduction": {
+        "title": "15. Security and production use",
+        "groups": [
+          {
+            "body": "The Starter includes structural security features, but no software can be considered absolutely secure."
+          },
+          {
+            "intro": "Before using the code in production, the buyer should:",
+            "items": [
+              "Review the configurations",
+              "Replace secrets and credentials",
+              "Configure HTTPS",
+              "Configure environments",
+              "Review permissions",
+              "Test the applicable flows",
+              "Configure backups and monitoring",
+              "Track dependency updates",
+              "Carry out the security assessments appropriate to their own context"
+            ]
+          },
+          {
+            "body": "{{brand}} does not guarantee that the default configuration is sufficient for every scenario, industry or regulatory requirement."
+          }
+        ]
+      },
+      "thirdPartyComponents": {
+        "title": "16. Third-party components",
+        "groups": [
+          {
+            "body": "The product may use libraries, frameworks, tools and other third-party components."
+          },
+          {
+            "body": "These components remain subject to their own licenses, terms, policies and maintenance cycles."
+          },
+          {
+            "body": "{{brand}}'s Founder License does not replace or alter the licenses of third-party components."
+          },
+          {
+            "body": "The buyer is responsible for reviewing third-party obligations applicable to the distribution and use of their own End Product."
+          }
+        ]
+      },
+      "intellectualProperty": {
+        "title": "17. Intellectual property",
+        "groups": [
+          {
+            "body": "The {{brand}} brand, the LDS SaaS Starter name, the original documentation, commercial materials and the licensed code remain protected under applicable law."
+          },
+          {
+            "intro": "The purchase does not authorize:",
+            "items": [
+              "Registering confusingly similar trademarks",
+              "Presenting oneself as the author of the Starter",
+              "Removing mandatory notices",
+              "Using {{brand}}'s identity to suggest a partnership, certification or endorsement that does not exist"
+            ]
+          },
+          {
+            "body": "Intellectual property created exclusively by the buyer for the business rules of their End Product remains the buyer's, without prejudice to {{brand}}'s pre-existing rights over the Starter."
+          }
+        ]
+      },
+      "availabilityChanges": {
+        "title": "18. Availability and changes",
+        "groups": [
+          {
+            "intro": "{{brand}} may:",
+            "items": [
+              "Fix the website",
+              "Update the documentation",
+              "Change the commercial presentation",
+              "Replace delivery channels",
+              "Change technical service providers",
+              "Discontinue future offers",
+              "Create new editions and licenses"
+            ]
+          },
+          {
+            "body": "Future changes to the offer do not retroactively reduce the rights already granted to the buyer by the license they purchased."
+          },
+          {
+            "body": "{{brand}} may carry out temporary interruptions necessary for maintenance, security or migration."
+          }
+        ]
+      },
+      "suspensionTermination": {
+        "title": "19. Suspension and termination of access",
+        "groups": [
+          {
+            "intro": "Access to private materials may be suspended or terminated when there are reasonable indications of:",
+            "items": [
+              "Fraud",
+              "Chargeback",
+              "Confirmed refund",
+              "Unauthorized sharing",
+              "Redistribution",
+              "License violation",
+              "Attack or abuse against the systems",
+              "Legal requirement"
+            ]
+          },
+          {
+            "body": "Where applicable, the buyer may reach out to clarify the situation."
+          },
+          {
+            "body": "Suspension of access does not revoke mandatory rights granted under applicable law."
+          }
+        ]
+      },
+      "liabilityLimitation": {
+        "title": "20. Limitation of liability",
+        "groups": [
+          {
+            "intro": "To the extent permitted by applicable law, {{brand}} will not be liable for damages arising exclusively from:",
+            "items": [
+              "Modifications made by the buyer",
+              "Inadequate configurations",
+              "Credentials exposed by the buyer",
+              "Third-party infrastructure",
+              "Unavailability of external service providers",
+              "Use of the code without adequate testing",
+              "Obligations undertaken by the buyer toward their own customers",
+              "Legal violations committed in the buyer's End Product"
+            ]
+          },
+          {
+            "body": "This section does not exclude liability that cannot be excluded by law, nor does it limit mandatory consumer rights."
+          }
+        ]
+      },
+      "privacySection": {
+        "title": "21. Privacy",
+        "groups": [
+          {
+            "body": "The processing of personal data related to the website, purchase, support, license and access is described in the Privacy Policy:"
+          },
+          {
+            "body": "Hotmart also processes data according to its own terms and privacy policy."
+          }
+        ]
+      },
+      "communications": {
+        "title": "22. Communications",
+        "groups": [
+          {
+            "intro": "Communications related to:",
+            "items": [
+              "Purchase",
+              "Delivery",
+              "License",
+              "Support",
+              "Security",
+              "Updates",
+              "Relevant changes to these Terms"
+            ],
+            "note": "May be sent to the email address used at purchase or provided by the buyer."
+          },
+          {
+            "body": "The buyer must keep their contact details up to date."
+          }
+        ]
+      },
+      "changes": {
+        "title": "23. Changes to these Terms",
+        "groups": [
+          {
+            "intro": "These Terms may be updated to reflect:",
+            "items": [
+              "Changes to the products",
+              "New service providers",
+              "Operational changes",
+              "Legal requirements",
+              "Clarity improvements"
+            ]
+          },
+          {
+            "body": "The version applicable to a purchase will be preserved in commercial records when necessary."
+          },
+          {
+            "body": "Meaningful changes will be indicated by updating the effective date."
+          }
+        ]
+      },
+      "governingLaw": {
+        "title": "24. Governing law and dispute resolution",
+        "groups": [
+          {
+            "body": "These Terms are governed by the laws of the Federative Republic of Brazil."
+          },
+          {
+            "body": "Nothing in these Terms limits rights or territorial jurisdiction rules that are mandatory under consumer protection law."
+          },
+          {
+            "body": "Before starting a formal dispute, the parties are encouraged to try to reach a solution through:"
+          },
+          {
+            "body": "If a consensual solution is not possible, the venue defined by applicable law will have jurisdiction."
+          }
+        ]
+      },
+      "contact": {
+        "title": "25. Contact",
+        "groups": [
+          {
+            "body": "Questions about these Terms, the purchase or the product may be sent to {{brand}} (Bruno Gilberto da Silva, operating under the {{brand}} brand):"
+          }
+        ]
+      }
+    }
+  },
   "languageSwitcher": {
     "label": "Language",
     "en": "English",

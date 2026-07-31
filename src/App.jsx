@@ -12,11 +12,13 @@ import Faq from './components/Faq/Faq.jsx'
 import About from './components/About/About.jsx'
 import Footer from './components/Footer/Footer.jsx'
 import PrivacyPolicy from './pages/PrivacyPolicy/PrivacyPolicy.jsx'
-import { isPrivacyRoute } from './utils/routing.js'
+import TermsOfUse from './pages/TermsOfUse/TermsOfUse.jsx'
+import { isPrivacyRoute, isTermsRoute } from './utils/routing.js'
 
 function App() {
   const { t } = useTranslation()
   const showPrivacyPolicy = isPrivacyRoute()
+  const showTermsOfUse = isTermsRoute()
 
   return (
     <>
@@ -27,6 +29,8 @@ function App() {
       <main id="main-content">
         {showPrivacyPolicy ? (
           <PrivacyPolicy />
+        ) : showTermsOfUse ? (
+          <TermsOfUse />
         ) : (
           <>
             <Hero />

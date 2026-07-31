@@ -1,13 +1,15 @@
-// Minimal path-based routing for a two-page site (landing + privacy
-// policy). React Router isn't installed anywhere in this project, and
-// adding it just for one extra static page would be more complexity than
-// the site needs. Navigation between pages uses plain <a href> links (full
-// page loads), so no client-side history management is required — the
-// route is simply read once from window.location.pathname on load.
+// Minimal path-based routing for a small multi-page site (landing +
+// privacy policy + terms). React Router isn't installed anywhere in this
+// project, and adding it just for a couple of static pages would be more
+// complexity than the site needs. Navigation between pages uses plain
+// <a href> links (full page loads), so no client-side history management
+// is required — the route is simply read once from window.location.pathname
+// on load.
 
 export const ROUTES = {
   HOME: '/',
   PRIVACY: '/privacy',
+  TERMS: '/terms',
 };
 
 function normalizePath(pathname) {
@@ -29,6 +31,10 @@ export function isHomeRoute(pathname = getCurrentPath()) {
 
 export function isPrivacyRoute(pathname = getCurrentPath()) {
   return pathname === ROUTES.PRIVACY;
+}
+
+export function isTermsRoute(pathname = getCurrentPath()) {
+  return pathname === ROUTES.TERMS;
 }
 
 // Resolves an in-page section link (e.g. "#product") so it keeps working
