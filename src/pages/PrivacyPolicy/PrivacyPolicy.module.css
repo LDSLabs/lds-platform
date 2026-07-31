@@ -45,6 +45,21 @@
   letter-spacing: -0.01em;
 }
 
+.group {
+  margin-top: var(--space-4);
+}
+
+.group:first-child {
+  margin-top: 0;
+}
+
+.subheading {
+  margin-top: var(--space-4);
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
 .paragraph {
   margin-top: var(--space-3);
   color: var(--color-text-muted);

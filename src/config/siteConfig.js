@@ -20,7 +20,7 @@ export const siteConfig = {
   githubUrl: 'https://github.com/LDSLabs',
 
   // Real contact mailbox.
-  contactEmail: 'hello@ldshome.com.br',
+  contactEmail: 'contato@ldshome.com.br',
 
   // Formspree endpoint for the waitlist form. While this is falsy,
   // WaitlistForm runs in local-only mode: it still validates input but

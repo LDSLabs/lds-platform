@@ -5,31 +5,59 @@ import { siteConfig } from '../../config/siteConfig.js';
 import styles from './PrivacyPolicy.module.css';
 
 // Section keys rendered in order below. Each maps to a
-// `privacy.sections.<key>` entry in src/locales/*.json — `intro`, `body`,
-// `items` and `note` are all optional per section and simply skipped when
-// not present for a given key.
+// `privacy.sections.<key>` entry in src/locales/*.json. A section has a
+// `title` and a `groups` array; each group may carry its own `title`
+// (rendered as h3), an `intro`/`body` paragraph, an `items` list and a
+// `note` — all optional and simply skipped when absent, so one section can
+// hold several sub-topics (e.g. the different ways data is collected)
+// without duplicating markup per case.
 const SECTION_KEYS = [
   'whoWeAre',
   'dataCollected',
-  'howCollected',
   'purposes',
   'legalBasis',
   'sharing',
   'internationalTransfers',
   'retention',
+  'refundRevocation',
   'rights',
   'exerciseRights',
   'security',
-  'children',
   'cookies',
+  'children',
   'communications',
   'changes',
   'contact',
 ];
 
-// Sections that additionally render the brand's real domain/email as
-// functional links, instead of plain translated text.
-const SECTIONS_WITH_CONTACT_LINKS = new Set(['whoWeAre', 'contact']);
+// Sections whose first group additionally renders the brand's real
+// domain/email as functional links, instead of plain translated text.
+// 'email' renders only the mailto link, 'domain-email' also renders the
+// site domain.
+const CONTACT_LINK_TYPE = {
+  whoWeAre: 'domain-email',
+  exerciseRights: 'email',
+  contact: 'domain-email',
+};
+
+function ContactLinks({ type }) {
+  return (
+    <ul className={styles.list}>
+      {type === 'domain-email' && (
+        <li>
+          <a href={site.domain} className={styles.inlineLink}>
+            {site.displayDomain}
+          </a>
+        </li>
+      )}
+      <li>
+        <a href={`mailto:${siteConfig.contactEmail}`} className={styles.inlineLink}>
+          {siteConfig.contactEmail}
+        </a>
+      </li>
+    </ul>
+  );
+}
 
 function PrivacyPolicy() {
   const { t } = useTranslation();
@@ -88,46 +116,46 @@ function PrivacyPolicy() {
 
         {SECTION_KEYS.map((key) => {
           const base = `privacy.sections.${key}`;
-          const intro = t(`${base}.intro`, { defaultValue: '' });
-          const body = t(`${base}.body`, {
-            brand,
-            email: siteConfig.contactEmail,
-            defaultValue: '',
-          });
-          const note = t(`${base}.note`, { defaultValue: '' });
-          const items = t(`${base}.items`, { returnObjects: true, defaultValue: null });
+          const rawGroups = t(`${base}.groups`, { returnObjects: true, defaultValue: [] });
+          const groupCount = Array.isArray(rawGroups) ? rawGroups.length : 0;
+          const contactType = CONTACT_LINK_TYPE[key];
 
           return (
             <div key={key} className={styles.block}>
               <h2 className={styles.heading}>{t(`${base}.title`)}</h2>
 
-              {intro && <p className={styles.paragraph}>{intro}</p>}
-              {body && <p className={styles.paragraph}>{body}</p>}
+              {Array.from({ length: groupCount }, (_, index) => {
+                const groupBase = `${base}.groups.${index}`;
+                const groupTitle = t(`${groupBase}.title`, { defaultValue: '' });
+                const intro = t(`${groupBase}.intro`, { brand, defaultValue: '' });
+                const body = t(`${groupBase}.body`, {
+                  brand,
+                  email: siteConfig.contactEmail,
+                  defaultValue: '',
+                });
+                const note = t(`${groupBase}.note`, { brand, defaultValue: '' });
+                const items = t(`${groupBase}.items`, { returnObjects: true, defaultValue: null });
 
-              {Array.isArray(items) && items.length > 0 && (
-                <ul className={styles.list}>
-                  {items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              )}
+                return (
+                  <div key={index} className={styles.group}>
+                    {groupTitle && <h3 className={styles.subheading}>{groupTitle}</h3>}
+                    {intro && <p className={styles.paragraph}>{intro}</p>}
+                    {body && <p className={styles.paragraph}>{body}</p>}
 
-              {SECTIONS_WITH_CONTACT_LINKS.has(key) && (
-                <ul className={styles.list}>
-                  <li>
-                    <a href={site.domain} className={styles.inlineLink}>
-                      {site.displayDomain}
-                    </a>
-                  </li>
-                  <li>
-                    <a href={`mailto:${siteConfig.contactEmail}`} className={styles.inlineLink}>
-                      {siteConfig.contactEmail}
-                    </a>
-                  </li>
-                </ul>
-              )}
+                    {Array.isArray(items) && items.length > 0 && (
+                      <ul className={styles.list}>
+                        {items.map((item) => (
+                          <li key={item}>{item}</li>
+                        ))}
+                      </ul>
+                    )}
 
-              {note && <p className={styles.note}>{note}</p>}
+                    {contactType && index === 0 && <ContactLinks type={contactType} />}
+
+                    {note && <p className={styles.note}>{note}</p>}
+                  </div>
+                );
+              })}
             </div>
           );
         })}

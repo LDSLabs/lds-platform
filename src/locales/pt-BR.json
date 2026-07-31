@@ -133,115 +133,285 @@
   },
   "privacy": {
     "metaTitle": "Política de Privacidade — {{brand}}",
-    "metaDescription": "Como a {{brand}} coleta, usa e protege os dados enviados por meio deste site.",
+    "metaDescription": "Como a {{brand}} coleta, usa e protege dados pessoais em compras, licenças, suporte e no uso deste site.",
     "title": "Política de Privacidade",
     "effectiveDateLabel": "Data de vigência",
-    "effectiveDate": "16 de julho de 2026",
-    "intro": "Esta Política de Privacidade explica quais informações a {{brand}} coleta por meio deste site, por que as coletamos e como você pode exercer seus direitos sobre elas. Ela reflete apenas nossas práticas atuais e não constitui aconselhamento jurídico nem garantia de conformidade com qualquer lei específica.",
+    "effectiveDate": "31 de julho de 2026",
+    "intro": "Esta Política de Privacidade explica como a {{brand}} coleta, utiliza, armazena e compartilha dados pessoais por meio do site ldshome.com.br, de suas páginas de vendas, produtos digitais, licenças, canais de suporte e serviços relacionados.",
     "backToHome": "Voltar para o início",
     "sections": {
       "whoWeAre": {
         "title": "Quem somos",
-        "body": "A {{brand}} é um projeto independente que desenvolve produtos e ferramentas para desenvolvedores, atualmente em fase de acesso antecipado."
-      },
-      "dataCollected": {
-        "title": "Dados que coletamos",
-        "intro": "Ao usar o formulário de acesso antecipado ou interagir de outra forma com este site, podemos coletar:",
-        "items": [
-          "Seu nome",
-          "Seu endereço de e-mail",
-          "Uma indicação opcional de interesse em participar do nosso programa beta",
-          "Dados técnicos básicos que podem ser processados automaticamente pela nossa infraestrutura de hospedagem ou pelo Formspree, como endereço IP, data/hora e informações da requisição, quando aplicável",
-          "Sua preferência de idioma, armazenada apenas no seu navegador via localStorage"
+        "groups": [
+          {
+            "body": "A {{brand}} é um projeto independente que desenvolve e comercializa softwares, bases de código, documentação e ferramentas para desenvolvedores."
+          }
         ]
       },
-      "howCollected": {
-        "title": "Como coletamos",
-        "items": [
-          "Por meio do formulário de lista de espera de acesso antecipado",
-          "Por meio da sua interação direta com o site",
-          "Por meio do processamento técnico necessário para entregar o site ao seu navegador"
+      "dataCollected": {
+        "title": "Dados que podemos coletar",
+        "groups": [
+          {
+            "title": "Ao utilizar nosso site ou lista de espera",
+            "intro": "Podemos coletar:",
+            "items": [
+              "Nome",
+              "Endereço de e-mail",
+              "Interesse em produtos, acesso antecipado ou programas beta",
+              "Preferência de idioma armazenada no navegador",
+              "Dados técnicos básicos, como endereço IP, data, hora, navegador e informações da requisição"
+            ]
+          },
+          {
+            "title": "Ao adquirir um produto",
+            "intro": "As compras são processadas pela Hotmart. Podemos receber os dados necessários para identificar e administrar a transação, como:",
+            "items": [
+              "Nome",
+              "Endereço de e-mail",
+              "País ou região",
+              "Produto e oferta adquiridos",
+              "Código e status da transação",
+              "Data da compra",
+              "Status de pagamento, reembolso ou chargeback",
+              "Dados necessários para entrega, suporte e emissão da licença"
+            ],
+            "note": "A {{brand}} não recebe nem armazena os dados completos do cartão utilizado no pagamento. O processamento financeiro é realizado pela Hotmart de acordo com seus próprios termos e política de privacidade."
+          },
+          {
+            "title": "Ao emitir e administrar uma licença",
+            "intro": "Podemos registrar:",
+            "items": [
+              "ID individual da licença",
+              "Edição e versão do produto",
+              "Data da compra",
+              "Prazo de atualizações",
+              "Validade técnica",
+              "Status da licença",
+              "Vínculo entre a licença e a transação",
+              "Acesso a repositórios, downloads, suporte e materiais privados"
+            ],
+            "note": "O arquivo de licença entregue ao comprador não precisa conter CPF, dados bancários ou informações de pagamento."
+          },
+          {
+            "title": "Ao solicitar suporte",
+            "intro": "Podemos coletar:",
+            "items": [
+              "Nome e e-mail",
+              "Mensagens enviadas",
+              "ID da licença ou da transação",
+              "Informações técnicas",
+              "Logs, capturas de tela ou arquivos fornecidos voluntariamente",
+              "Histórico necessário para acompanhar e resolver a solicitação"
+            ],
+            "note": "O comprador não deve enviar senhas, chaves privadas, tokens, dados pessoais de usuários finais ou segredos de produção."
+          }
         ]
       },
       "purposes": {
-        "title": "Por que coletamos",
-        "items": [
-          "Para administrar a lista de espera de acesso antecipado",
-          "Para enviar atualizações do produto",
-          "Para enviar convites de acesso antecipado ou beta",
-          "Para responder a contatos",
-          "Para ajudar a prevenir abusos ou problemas de segurança"
-        ],
-        "note": "Não utilizamos seus dados para publicidade comportamental e não os vendemos a terceiros."
+        "title": "Como utilizamos os dados",
+        "groups": [
+          {
+            "intro": "Podemos utilizar os dados para:",
+            "items": [
+              "Administrar a lista de espera",
+              "Responder a contatos",
+              "Processar e confirmar compras",
+              "Entregar produtos digitais",
+              "Emitir e administrar licenças",
+              "Liberar ou remover acesso a atualizações e materiais privados",
+              "Prestar suporte",
+              "Comunicar correções, atualizações e informações relacionadas ao produto",
+              "Processar solicitações de reembolso",
+              "Prevenir fraude, abuso, compartilhamento e redistribuição não autorizada",
+              "Proteger nossos sistemas e direitos",
+              "Cumprir obrigações legais, fiscais e regulatórias",
+              "Exercer ou defender direitos em processos administrativos, arbitrais ou judiciais"
+            ],
+            "note": "Não vendemos dados pessoais e não os utilizamos para publicidade comportamental."
+          }
+        ]
       },
       "legalBasis": {
-        "title": "Base legal",
-        "intro": "Dependendo da sua jurisdição, nos baseamos em:",
-        "items": [
-          "Seu consentimento, para comunicações e para a lista de espera",
-          "Procedimentos preliminares solicitados por você, quando aplicável",
-          "Nosso legítimo interesse, estritamente limitado ao necessário para a segurança e o funcionamento do site, quando aplicável"
+        "title": "Bases legais",
+        "groups": [
+          {
+            "intro": "Dependendo da situação, o tratamento poderá ocorrer com base:",
+            "items": [
+              "No consentimento, para lista de espera e comunicações promocionais",
+              "Na execução de contrato e em procedimentos preliminares relacionados à compra",
+              "No cumprimento de obrigação legal ou regulatória",
+              "No exercício regular de direitos",
+              "No legítimo interesse relacionado à segurança, prevenção de fraude, suporte e proteção do produto, observado o impacto sobre os direitos do titular"
+            ]
+          }
         ]
       },
       "sharing": {
-        "title": "Compartilhamento e operadores",
-        "intro": "Trabalhamos com um pequeno número de fornecedores que processam dados em nosso nome:",
-        "items": [
-          "Formspree — processa e armazena os envios do formulário de lista de espera",
-          "Vercel — hospeda e entrega este site",
-          "Hostinger — fornece serviços de e-mail e DNS, quando aplicável"
-        ],
-        "note": "Esses fornecedores podem processar dados técnicos de acordo com seus próprios termos e políticas de privacidade. Não vendemos seus dados a ninguém."
+        "title": "Compartilhamento e fornecedores",
+        "groups": [
+          {
+            "intro": "Podemos utilizar fornecedores que tratam dados para viabilizar nossos serviços, incluindo:",
+            "items": [
+              "Hotmart: checkout, pagamentos, entrega e gestão das transações",
+              "Formspree: processamento de formulários do site",
+              "Vercel: hospedagem e distribuição do site",
+              "Hostinger: e-mail e serviços de domínio",
+              "GitHub: acesso privado a repositórios ou atualizações, quando aplicável"
+            ],
+            "note": "Esses fornecedores poderão tratar dados de acordo com seus próprios termos, políticas e medidas de segurança."
+          },
+          {
+            "intro": "Também poderemos compartilhar dados quando necessário para:",
+            "items": [
+              "Cumprir obrigação legal",
+              "Responder a autoridades competentes",
+              "Investigar fraude ou violação de licença",
+              "Proteger direitos da {{brand}}, compradores ou terceiros"
+            ]
+          }
+        ]
       },
       "internationalTransfers": {
         "title": "Transferências internacionais",
-        "body": "Formspree, Vercel e outros fornecedores de infraestrutura que utilizamos podem processar dados em países diferentes do seu. Não afirmamos um país específico de processamento sem confirmação prévia, e buscamos trabalhar com fornecedores que mantenham medidas razoáveis de proteção de dados."
+        "groups": [
+          {
+            "body": "Alguns fornecedores podem armazenar ou processar dados fora do Brasil. Nesses casos, procuramos utilizar serviços que ofereçam medidas razoáveis de proteção e mecanismos compatíveis com a legislação aplicável."
+          }
+        ]
       },
       "retention": {
-        "title": "Por quanto tempo mantemos seus dados",
-        "body": "Mantemos seus dados apenas pelo tempo necessário para administrar a lista de espera, enviar comunicações, conduzir o programa beta, cumprir obrigações legais ou resolver disputas. Você pode solicitar a exclusão a qualquer momento. Ainda não definimos um prazo fixo de retenção."
+        "title": "Armazenamento e retenção",
+        "groups": [
+          {
+            "intro": "Manteremos os dados somente pelo tempo necessário para:",
+            "items": [
+              "Executar a compra e entregar o produto",
+              "Administrar a licença e o acesso às atualizações",
+              "Prestar suporte",
+              "Manter registros comerciais e fiscais",
+              "Atender obrigações legais",
+              "Prevenir fraude",
+              "Exercer ou defender direitos"
+            ]
+          },
+          {
+            "body": "Registros relacionados à compra, licença, reembolso ou violação contratual poderão ser mantidos mesmo após o encerramento do suporte ou da licença, quando necessários para cumprimento legal ou defesa de direitos."
+          }
+        ]
+      },
+      "refundRevocation": {
+        "title": "Reembolso e revogação",
+        "groups": [
+          {
+            "intro": "Quando um reembolso ou chargeback for confirmado, poderemos:",
+            "items": [
+              "Marcar a licença como revogada",
+              "Encerrar o acesso ao suporte",
+              "Remover acesso a atualizações, repositórios e materiais privados",
+              "Manter o registro mínimo necessário da transação e da revogação",
+              "Utilizar esses registros para prevenir uso ou distribuição não autorizada"
+            ]
+          }
+        ]
       },
       "rights": {
         "title": "Seus direitos",
-        "intro": "Dependendo da legislação aplicável, você pode ter o direito de:",
-        "items": [
-          "Confirmar se tratamos seus dados",
-          "Acessar seus dados",
-          "Corrigir dados incorretos",
-          "Solicitar a exclusão dos seus dados",
-          "Ser informado sobre com quem compartilhamos seus dados",
-          "Revogar seu consentimento a qualquer momento",
-          "Se opor ou solicitar a restrição de determinados tratamentos, quando aplicável",
-          "Solicitar a portabilidade dos dados, quando aplicável"
+        "groups": [
+          {
+            "intro": "Nos termos da legislação aplicável, você poderá solicitar:",
+            "items": [
+              "Confirmação da existência de tratamento",
+              "Acesso aos seus dados",
+              "Correção de dados incompletos ou incorretos",
+              "Informações sobre compartilhamento",
+              "Anonimização, bloqueio ou exclusão, quando cabível",
+              "Portabilidade, quando aplicável",
+              "Revogação do consentimento",
+              "Oposição ao tratamento, nas hipóteses previstas em lei",
+              "Revisão de decisões automatizadas, quando aplicável"
+            ]
+          }
         ]
       },
       "exerciseRights": {
         "title": "Como exercer seus direitos",
-        "body": "Envie um e-mail para {{email}} com o assunto \"Solicitação de Privacidade\". Podemos solicitar informações razoáveis para confirmar sua identidade e proteger seus dados antes de atender à sua solicitação."
+        "groups": [
+          {
+            "body": "Envie um e-mail para:"
+          },
+          {
+            "body": "Utilize o assunto \"Solicitação de Privacidade\". Poderemos solicitar informações razoáveis para confirmar a identidade do solicitante e proteger os dados contra acesso indevido."
+          },
+          {
+            "body": "Pedidos relacionados diretamente aos dados mantidos pela Hotmart também poderão precisar ser encaminhados à Central de Privacidade da própria plataforma."
+          }
+        ]
       },
       "security": {
         "title": "Segurança",
-        "body": "Adotamos medidas técnicas e organizacionais razoáveis para proteger seus dados. Nenhum método de transmissão ou armazenamento é totalmente seguro, por isso não podemos garantir segurança absoluta."
-      },
-      "children": {
-        "title": "Crianças e adolescentes",
-        "body": "Este site não é direcionado intencionalmente a crianças, e não coletamos conscientemente dados de crianças. Se você acredita que uma criança nos forneceu dados pessoais, entre em contato conosco para que possamos resolver a situação."
+        "groups": [
+          {
+            "body": "Adotamos medidas técnicas e organizacionais razoáveis para proteger os dados contra acesso, alteração, divulgação ou destruição não autorizada."
+          },
+          {
+            "body": "Nenhum serviço conectado à internet oferece segurança absoluta. Por isso, não podemos garantir que incidentes nunca ocorrerão."
+          }
+        ]
       },
       "cookies": {
         "title": "Cookies e armazenamento local",
-        "body": "Atualmente não utilizamos cookies de publicidade ou de analytics. Sua preferência de idioma pode ser armazenada no seu navegador por meio de localStorage. Alguns fornecedores técnicos podem usar tecnologias estritamente necessárias ao funcionamento do serviço."
+        "groups": [
+          {
+            "body": "No site ldshome.com.br, a preferência de idioma poderá ser armazenada no navegador por meio de localStorage."
+          },
+          {
+            "body": "Não utilizamos atualmente cookies próprios de publicidade comportamental ou analytics no site principal."
+          },
+          {
+            "body": "A página de vendas, o checkout e outras páginas hospedadas pela Hotmart poderão utilizar cookies e tecnologias necessárias ao funcionamento, segurança e processamento da compra, conforme a política própria da Hotmart."
+          }
+        ]
+      },
+      "children": {
+        "title": "Crianças e adolescentes",
+        "groups": [
+          {
+            "body": "Os produtos e serviços da {{brand}} são destinados a desenvolvedores e profissionais de tecnologia e não são direcionados intencionalmente a crianças."
+          },
+          {
+            "body": "Caso você acredite que dados de uma criança foram enviados indevidamente, entre em contato para que possamos analisar a situação."
+          }
+        ]
       },
       "communications": {
         "title": "Comunicações",
-        "body": "Você pode parar de receber mensagens nossas a qualquer momento enviando um e-mail e solicitando a remoção. Se futuramente introduzirmos uma newsletter, pretendemos incluir um link de cancelamento diretamente nessas mensagens."
+        "groups": [
+          {
+            "body": "Você poderá solicitar a interrupção de comunicações promocionais pelo e-mail {{email}} ou pelo mecanismo de cancelamento disponível na mensagem."
+          },
+          {
+            "body": "Mensagens estritamente relacionadas à compra, segurança, licença, suporte ou alterações relevantes do produto poderão continuar sendo enviadas quando necessárias à execução do contrato."
+          }
+        ]
       },
       "changes": {
         "title": "Alterações nesta política",
-        "body": "Podemos atualizar esta política de tempos em tempos. Mudanças relevantes serão indicadas pela atualização da data de vigência no topo desta página."
+        "groups": [
+          {
+            "body": "Esta política poderá ser atualizada para refletir mudanças nos produtos, fornecedores, processos ou requisitos legais."
+          },
+          {
+            "body": "A data de vigência no início da página será atualizada sempre que houver uma nova versão."
+          }
+        ]
       },
       "contact": {
         "title": "Contato",
-        "body": "Se você tiver dúvidas sobre esta política ou sobre como tratamos seus dados, fale conosco:"
+        "groups": [
+          {
+            "body": "Dúvidas sobre esta política ou sobre o tratamento de dados podem ser enviadas para:"
+          }
+        ]
       }
     }
   },

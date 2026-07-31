@@ -133,115 +133,285 @@
   },
   "privacy": {
     "metaTitle": "Privacy Policy — {{brand}}",
-    "metaDescription": "How {{brand}} collects, uses and protects the data submitted through this website.",
+    "metaDescription": "How {{brand}} collects, uses and protects personal data across purchases, licenses, support and the use of this website.",
     "title": "Privacy Policy",
     "effectiveDateLabel": "Effective date",
-    "effectiveDate": "July 16, 2026",
-    "intro": "This Privacy Policy explains what information {{brand}} collects through this website, why we collect it, and how you can exercise your rights over it. It reflects our current practices only and is not legal advice or a guarantee of compliance with any specific law.",
+    "effectiveDate": "July 31, 2026",
+    "intro": "This Privacy Policy explains how {{brand}} collects, uses, stores and shares personal data through the ldshome.com.br website, its sales pages, digital products, licenses, support channels and related services.",
     "backToHome": "Back to home",
     "sections": {
       "whoWeAre": {
         "title": "Who we are",
-        "body": "{{brand}} is an independent project building developer products and tools, currently in its early-access stage."
-      },
-      "dataCollected": {
-        "title": "Data we collect",
-        "intro": "When you use the early-access form or otherwise interact with this website, we may collect:",
-        "items": [
-          "Your name",
-          "Your email address",
-          "An optional indication of interest in participating in our beta program",
-          "Basic technical data that may be automatically processed by our hosting infrastructure or by Formspree, such as IP address, date/time and request information, where applicable",
-          "Your language preference, stored only in your browser via localStorage"
+        "groups": [
+          {
+            "body": "{{brand}} is an independent project that develops and sells software, codebases, documentation and tools for developers."
+          }
         ]
       },
-      "howCollected": {
-        "title": "How we collect it",
-        "items": [
-          "Through the early-access waitlist form",
-          "Through your direct interaction with the website",
-          "Through technical processing necessary to deliver the website to your browser"
+      "dataCollected": {
+        "title": "Data we may collect",
+        "groups": [
+          {
+            "title": "When you use our website or waitlist",
+            "intro": "We may collect:",
+            "items": [
+              "Name",
+              "Email address",
+              "Interest in products, early access or beta programs",
+              "Language preference stored in your browser",
+              "Basic technical data, such as IP address, date, time, browser and request information"
+            ]
+          },
+          {
+            "title": "When you purchase a product",
+            "intro": "Purchases are processed by Hotmart. We may receive the data necessary to identify and administer the transaction, such as:",
+            "items": [
+              "Name",
+              "Email address",
+              "Country or region",
+              "Product and offer purchased",
+              "Transaction code and status",
+              "Purchase date",
+              "Payment, refund or chargeback status",
+              "Data necessary for delivery, support and license issuance"
+            ],
+            "note": "{{brand}} does not receive or store the full card data used for payment. Financial processing is carried out by Hotmart according to its own terms and privacy policy."
+          },
+          {
+            "title": "When we issue and administer a license",
+            "intro": "We may record:",
+            "items": [
+              "Individual license ID",
+              "Product edition and version",
+              "Purchase date",
+              "Update period",
+              "Technical validity",
+              "License status",
+              "The link between the license and the transaction",
+              "Access to repositories, downloads, support and private materials"
+            ],
+            "note": "The license file delivered to the buyer does not need to contain national ID, banking data or payment information."
+          },
+          {
+            "title": "When you request support",
+            "intro": "We may collect:",
+            "items": [
+              "Name and email",
+              "Messages sent",
+              "License or transaction ID",
+              "Technical information",
+              "Logs, screenshots or files voluntarily provided",
+              "History necessary to follow up on and resolve the request"
+            ],
+            "note": "Buyers should not send passwords, private keys, tokens, end-user personal data or production secrets."
+          }
         ]
       },
       "purposes": {
-        "title": "Why we collect it",
-        "items": [
-          "To manage the early-access waitlist",
-          "To send product updates",
-          "To send early-access or beta invitations",
-          "To respond to contact requests",
-          "To help prevent abuse or security issues"
-        ],
-        "note": "We do not use your data for behavioral advertising, and we do not sell it to third parties."
+        "title": "How we use the data",
+        "groups": [
+          {
+            "intro": "We may use the data to:",
+            "items": [
+              "Administer the waitlist",
+              "Respond to contact requests",
+              "Process and confirm purchases",
+              "Deliver digital products",
+              "Issue and administer licenses",
+              "Grant or remove access to updates and private materials",
+              "Provide support",
+              "Communicate fixes, updates and product-related information",
+              "Process refund requests",
+              "Prevent fraud, abuse, sharing and unauthorized redistribution",
+              "Protect our systems and rights",
+              "Comply with legal, tax and regulatory obligations",
+              "Exercise or defend rights in administrative, arbitration or judicial proceedings"
+            ],
+            "note": "We do not sell personal data and do not use it for behavioral advertising."
+          }
+        ]
       },
       "legalBasis": {
-        "title": "Legal basis",
-        "intro": "Depending on your jurisdiction, we rely on:",
-        "items": [
-          "Your consent, for communications and the waitlist",
-          "Steps taken at your request, when applicable",
-          "Our legitimate interest, strictly limited to what is necessary for the security and functioning of the website, when applicable"
+        "title": "Legal bases",
+        "groups": [
+          {
+            "intro": "Depending on the situation, processing may take place based on:",
+            "items": [
+              "Consent, for the waitlist and promotional communications",
+              "Performance of a contract and preliminary steps related to the purchase",
+              "Compliance with a legal or regulatory obligation",
+              "The regular exercise of rights",
+              "Legitimate interest related to security, fraud prevention, support and product protection, taking into account the impact on the data subject's rights"
+            ]
+          }
         ]
       },
       "sharing": {
-        "title": "Sharing and processors",
-        "intro": "We work with a small number of service providers who process data on our behalf:",
-        "items": [
-          "Formspree — processes and stores waitlist form submissions",
-          "Vercel — hosts and delivers this website",
-          "Hostinger — provides email and DNS services, where applicable"
-        ],
-        "note": "These providers may process technical data according to their own terms and privacy policies. We do not sell your data to anyone."
+        "title": "Sharing and service providers",
+        "groups": [
+          {
+            "intro": "We may use service providers that process data to enable our services, including:",
+            "items": [
+              "Hotmart: checkout, payments, delivery and transaction management",
+              "Formspree: processing of website forms",
+              "Vercel: website hosting and delivery",
+              "Hostinger: email and domain services",
+              "GitHub: private access to repositories or updates, where applicable"
+            ],
+            "note": "These providers may process data according to their own terms, policies and security measures."
+          },
+          {
+            "intro": "We may also share data when necessary to:",
+            "items": [
+              "Comply with a legal obligation",
+              "Respond to competent authorities",
+              "Investigate fraud or license violation",
+              "Protect the rights of {{brand}}, buyers or third parties"
+            ]
+          }
+        ]
       },
       "internationalTransfers": {
         "title": "International transfers",
-        "body": "Formspree, Vercel and other infrastructure providers we use may process data in countries other than your own. We do not claim a specific country of processing without confirming it first, and we aim to work with providers that maintain reasonable data protection safeguards."
+        "groups": [
+          {
+            "body": "Some service providers may store or process data outside Brazil. In these cases, we aim to use services that offer reasonable protection measures and mechanisms compatible with applicable law."
+          }
+        ]
       },
       "retention": {
-        "title": "How long we keep your data",
-        "body": "We keep your data only for as long as it's needed to manage the waitlist, send communications, run the beta program, meet legal obligations, or resolve disputes. You can request deletion at any time. We have not yet defined a fixed retention period."
+        "title": "Storage and retention",
+        "groups": [
+          {
+            "intro": "We will keep data only for as long as necessary to:",
+            "items": [
+              "Carry out the purchase and deliver the product",
+              "Administer the license and access to updates",
+              "Provide support",
+              "Maintain business and tax records",
+              "Meet legal obligations",
+              "Prevent fraud",
+              "Exercise or defend rights"
+            ]
+          },
+          {
+            "body": "Records related to a purchase, license, refund or contractual violation may be kept even after support or the license has ended, when necessary for legal compliance or the defense of rights."
+          }
+        ]
+      },
+      "refundRevocation": {
+        "title": "Refund and revocation",
+        "groups": [
+          {
+            "intro": "When a refund or chargeback is confirmed, we may:",
+            "items": [
+              "Mark the license as revoked",
+              "End access to support",
+              "Remove access to updates, repositories and private materials",
+              "Keep the minimum record necessary of the transaction and the revocation",
+              "Use these records to prevent unauthorized use or distribution"
+            ]
+          }
+        ]
       },
       "rights": {
         "title": "Your rights",
-        "intro": "Depending on applicable law, you may have the right to:",
-        "items": [
-          "Confirm whether we process your data",
-          "Access your data",
-          "Correct inaccurate data",
-          "Request deletion of your data",
-          "Be informed about who we share your data with",
-          "Withdraw your consent at any time",
-          "Object to or request restriction of certain processing, where applicable",
-          "Request data portability, where applicable"
+        "groups": [
+          {
+            "intro": "Under applicable law, you may request:",
+            "items": [
+              "Confirmation of the existence of processing",
+              "Access to your data",
+              "Correction of incomplete or incorrect data",
+              "Information about sharing",
+              "Anonymization, blocking or deletion, where applicable",
+              "Portability, where applicable",
+              "Withdrawal of consent",
+              "Objection to processing, in the cases provided for by law",
+              "Review of automated decisions, where applicable"
+            ]
+          }
         ]
       },
       "exerciseRights": {
         "title": "How to exercise your rights",
-        "body": "Send an email to {{email}} with the subject \"Privacy Request\". We may ask for reasonable information to confirm your identity and protect your data before acting on your request."
+        "groups": [
+          {
+            "body": "Send an email to:"
+          },
+          {
+            "body": "Use the subject \"Privacy Request\". We may ask for reasonable information to confirm the requester's identity and protect the data against improper access."
+          },
+          {
+            "body": "Requests related directly to data held by Hotmart may also need to be sent to that platform's own Privacy Center."
+          }
+        ]
       },
       "security": {
         "title": "Security",
-        "body": "We adopt reasonable technical and organizational measures to protect your data. No method of transmission or storage is completely secure, so we can't guarantee absolute security."
-      },
-      "children": {
-        "title": "Children and teenagers",
-        "body": "This website is not intentionally directed at children, and we do not knowingly collect data from them. If you believe a child has provided us with personal data, please contact us so we can address it."
+        "groups": [
+          {
+            "body": "We adopt reasonable technical and organizational measures to protect data against unauthorized access, alteration, disclosure or destruction."
+          },
+          {
+            "body": "No service connected to the internet offers absolute security. For that reason, we cannot guarantee that incidents will never occur."
+          }
+        ]
       },
       "cookies": {
         "title": "Cookies and local storage",
-        "body": "We do not currently use advertising or analytics cookies. Your language preference may be stored in your browser through localStorage. Some technical providers may use strictly necessary technologies required to operate the service."
+        "groups": [
+          {
+            "body": "On the ldshome.com.br website, the language preference may be stored in your browser through localStorage."
+          },
+          {
+            "body": "We do not currently use our own behavioral advertising or analytics cookies on the main website."
+          },
+          {
+            "body": "The sales page, checkout and other pages hosted by Hotmart may use cookies and technologies necessary for the operation, security and processing of the purchase, in accordance with Hotmart's own policy."
+          }
+        ]
+      },
+      "children": {
+        "title": "Children and teenagers",
+        "groups": [
+          {
+            "body": "{{brand}}'s products and services are intended for developers and technology professionals and are not intentionally directed at children."
+          },
+          {
+            "body": "If you believe a child's data was submitted improperly, please contact us so we can look into the situation."
+          }
+        ]
       },
       "communications": {
         "title": "Communications",
-        "body": "You can stop receiving messages from us at any time by emailing us and requesting removal. If we introduce a newsletter in the future, we intend to add an unsubscribe link directly to those messages."
+        "groups": [
+          {
+            "body": "You may request that promotional communications stop by emailing {{email}} or through the unsubscribe mechanism available in the message."
+          },
+          {
+            "body": "Messages strictly related to the purchase, security, license, support or relevant product changes may continue to be sent when necessary for the performance of the contract."
+          }
+        ]
       },
       "changes": {
         "title": "Changes to this policy",
-        "body": "We may update this policy from time to time. Meaningful changes will be reflected by updating the effective date at the top of this page."
+        "groups": [
+          {
+            "body": "This policy may be updated to reflect changes in products, service providers, processes or legal requirements."
+          },
+          {
+            "body": "The effective date at the top of the page will be updated whenever a new version is published."
+          }
+        ]
       },
       "contact": {
         "title": "Contact",
-        "body": "If you have any questions about this policy or how we handle your data, reach out to us:"
+        "groups": [
+          {
+            "body": "Questions about this policy or about how data is handled may be sent to:"
+          }
+        ]
       }
     }
   },
