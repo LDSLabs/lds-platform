@@ -12,6 +12,13 @@ dist
 dist-ssr
 *.local
 
+# Environment variables — see .env.example for the public template.
+# Real values (e.g. VITE_CHECKOUT_URL once sales go live) are only ever
+# set in the Vercel build environment, never committed.
+.env
+.env.local
+.env.*.local
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

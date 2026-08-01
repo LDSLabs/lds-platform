@@ -2,8 +2,8 @@ import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import Button from '../Button/Button.jsx';
 import Tag from '../Tag/Tag.jsx';
+import PurchaseCta from '../PurchaseCta/PurchaseCta.jsx';
 import { site } from '../../content/site.js';
-import { siteConfig } from '../../config/siteConfig.js';
 import { resolveHref } from '../../utils/routing.js';
 import styles from './Hero.module.css';
 
@@ -48,9 +48,7 @@ function Hero() {
         <p className={styles.subtitle}>{t('hero.subtitle')}</p>
 
         <div className={styles.actions}>
-          <Button href={resolveHref(siteConfig.checkoutUrl)} variant="primary">
-            {t('hero.primaryCta')}
-          </Button>
+          <PurchaseCta variant="primary" />
           <Button href={resolveHref('#features')} variant="secondary">
             {t('hero.secondaryCta')}
           </Button>

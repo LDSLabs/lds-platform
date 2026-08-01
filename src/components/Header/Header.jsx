@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import Button from '../Button/Button.jsx';
+import PurchaseCta from '../PurchaseCta/PurchaseCta.jsx';
 import LanguageSwitcher from '../LanguageSwitcher/LanguageSwitcher.jsx';
-import { site, navLinks, headerCta } from '../../content/site.js';
+import { site, navLinks } from '../../content/site.js';
 import { resolveHref } from '../../utils/routing.js';
 import styles from './Header.module.css';
 
@@ -48,14 +48,7 @@ function Header() {
           </ul>
           <div className={styles.navActions}>
             <LanguageSwitcher />
-            <Button
-              href={resolveHref(headerCta.href)}
-              variant="primary"
-              className={styles.cta}
-              onClick={closeMenu}
-            >
-              {t('nav.cta')}
-            </Button>
+            <PurchaseCta variant="primary" className={styles.cta} onClick={closeMenu} />
           </div>
         </nav>
       </div>

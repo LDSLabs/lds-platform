@@ -1,7 +1,6 @@
 import { useTranslation } from 'react-i18next';
-import Button from '../Button/Button.jsx';
-import { siteConfig } from '../../config/siteConfig.js';
-import { resolveHref } from '../../utils/routing.js';
+import PurchaseCta from '../PurchaseCta/PurchaseCta.jsx';
+import { salesConfig } from '../../config/salesConfig.js';
 import styles from './Pricing.module.css';
 
 function Pricing() {
@@ -29,9 +28,11 @@ function Pricing() {
             ))}
           </ul>
 
-          <Button href={resolveHref(siteConfig.checkoutUrl)} variant="primary" className={styles.cta}>
-            {t('pricing.cta')}
-          </Button>
+          <PurchaseCta variant="primary" className={styles.cta} />
+
+          {!salesConfig.salesEnabled && (
+            <p className={styles.prelaunchNote}>{t('pricing.prelaunchNote')}</p>
+          )}
 
           <p className={styles.note}>{t('pricing.note')}</p>
         </div>

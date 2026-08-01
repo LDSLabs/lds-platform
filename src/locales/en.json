@@ -14,6 +14,10 @@
     "menuClose": "Close menu",
     "comingSoon": "(coming soon)"
   },
+  "cta": {
+    "buyLabel": "Buy Founder License",
+    "disabledLabel": "Sales not open yet"
+  },
   "nav": {
     "primaryLabel": "Primary",
     "product": "Product",
@@ -21,14 +25,12 @@
     "package": "What's included",
     "pricing": "Founder License",
     "faq": "FAQ",
-    "about": "About",
-    "cta": "Buy Founder License"
+    "about": "About"
   },
   "hero": {
     "eyebrow": "Java 21 · Spring Boot · Multi-tenant",
     "title": "Ship your next SaaS with Java and Spring Boot faster",
     "subtitle": "A professional backend foundation with secure authentication, multiple organizations, permissions, auditing, PostgreSQL, Flyway, Docker, automated tests and a complete reference application.",
-    "primaryCta": "Buy Founder License",
     "secondaryCta": "See what's included",
     "versionNote": "LDS SaaS Starter v1.0.0 · Source code and documentation"
   },
@@ -150,7 +152,7 @@
       "30 days of email support",
       "7-day guarantee as shown at Hotmart's checkout"
     ],
-    "cta": "Buy Founder License",
+    "prelaunchNote": "Launch preparation is in progress. Purchasing will be enabled after the product package and commercial setup are complete.",
     "note": "After the first 10 buyers, price and conditions may be updated."
   },
   "notIncluded": {
@@ -244,7 +246,7 @@
     "metaDescription": "How {{brand}} collects, uses and protects personal data across purchases, licenses, support and the use of this website.",
     "title": "Privacy Policy",
     "effectiveDateLabel": "Effective date",
-    "effectiveDate": "July 31, 2026",
+    "effectiveDate": "August 1, 2026",
     "intro": "This Privacy Policy explains how {{brand}} collects, uses, stores and shares personal data through the ldshome.com.br website, its sales pages, digital products, licenses, support channels and related services.",
     "backToHome": "Back to home",
     "sections": {
@@ -528,7 +530,7 @@
     "metaDescription": "Terms governing the website, purchase, delivery and licensing of the LDS SaaS Starter.",
     "title": "Terms of Use and Purchase",
     "effectiveDateLabel": "Effective date",
-    "effectiveDate": "July 31, 2026",
+    "effectiveDate": "August 1, 2026",
     "intro": [
       "These Terms of Use and Purchase govern access to the ldshome.com.br website, the presentation, acquisition and delivery of the digital products offered by {{brand}}, and the commercial relationship arising from the purchase.",
       "By using the website or purchasing a product, you declare that you have read and understood these Terms, the Privacy Policy, the conditions shown on the offer page and, where applicable, the license delivered with the product."

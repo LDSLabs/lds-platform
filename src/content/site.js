@@ -26,9 +26,3 @@ export const navLinks = [
   { key: 'faq', href: '#faq' },
   { key: 'about', href: '#about' },
 ];
-
-// The header's primary CTA sends visitors straight to the Hotmart
-// checkout — it starts the purchase, not an in-page anchor.
-export const headerCta = {
-  href: siteConfig.checkoutUrl,
-};

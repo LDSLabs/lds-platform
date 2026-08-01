@@ -22,10 +22,9 @@ export const siteConfig = {
   // Real contact mailbox.
   contactEmail: 'contato@ldshome.com.br',
 
-  // Hotmart checkout for the LDS SaaS Starter Founder License. Every
-  // commercial CTA on the site (header, hero, pricing) reads from this
-  // single value — no component should hardcode the URL directly.
-  checkoutUrl: 'https://pay.hotmart.com/I106968388S',
+  // Checkout availability and URL are environment-derived, not hardcoded —
+  // see src/config/salesConfig.js. No fallback checkout URL lives in
+  // source; sales stay off until a valid one is supplied at build time.
 
   // Formspree endpoint used by the (currently removed) waitlist form.
   // Kept here, unused, since the Formspree project itself is still a live

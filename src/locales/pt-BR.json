@@ -14,6 +14,10 @@
     "menuClose": "Fechar menu",
     "comingSoon": "(em breve)"
   },
+  "cta": {
+    "buyLabel": "Comprar Founder License",
+    "disabledLabel": "Vendas ainda não liberadas"
+  },
   "nav": {
     "primaryLabel": "Principal",
     "product": "Produto",
@@ -21,14 +25,12 @@
     "package": "O que está incluído",
     "pricing": "Licença Founder",
     "faq": "FAQ",
-    "about": "Sobre",
-    "cta": "Comprar Founder License"
+    "about": "Sobre"
   },
   "hero": {
     "eyebrow": "Java 21 · Spring Boot · Multi-tenant",
     "title": "Lance seu próximo SaaS com Java e Spring Boot mais rápido",
     "subtitle": "Uma fundação backend profissional com autenticação segura, múltiplas organizações, permissões, auditoria, PostgreSQL, Flyway, Docker, testes automatizados e uma aplicação completa de referência.",
-    "primaryCta": "Comprar Founder License",
     "secondaryCta": "Ver o que está incluído",
     "versionNote": "LDS SaaS Starter v1.0.0 · Código-fonte e documentação"
   },
@@ -150,7 +152,7 @@
       "30 dias de suporte por e-mail",
       "Garantia de 7 dias conforme o checkout da Hotmart"
     ],
-    "cta": "Comprar Founder License",
+    "prelaunchNote": "Lançamento em preparação. A compra será liberada após a conclusão do pacote e da estrutura comercial.",
     "note": "Após os primeiros 10 compradores, preço e condições poderão ser atualizados."
   },
   "notIncluded": {
@@ -244,7 +246,7 @@
     "metaDescription": "Como a {{brand}} coleta, usa e protege dados pessoais em compras, licenças, suporte e no uso deste site.",
     "title": "Política de Privacidade",
     "effectiveDateLabel": "Data de vigência",
-    "effectiveDate": "31 de julho de 2026",
+    "effectiveDate": "1º de agosto de 2026",
     "intro": "Esta Política de Privacidade explica como a {{brand}} coleta, utiliza, armazena e compartilha dados pessoais por meio do site ldshome.com.br, de suas páginas de vendas, produtos digitais, licenças, canais de suporte e serviços relacionados.",
     "backToHome": "Voltar para o início",
     "sections": {
@@ -528,7 +530,7 @@
     "metaDescription": "Termos aplicáveis ao uso do site, à compra, à entrega e à licença do LDS SaaS Starter.",
     "title": "Termos de Uso e Compra",
     "effectiveDateLabel": "Data de vigência",
-    "effectiveDate": "31 de julho de 2026",
+    "effectiveDate": "1º de agosto de 2026",
     "intro": [
       "Estes Termos de Uso e Compra regulam o acesso ao site ldshome.com.br, a apresentação, aquisição e entrega dos produtos digitais oferecidos pela {{brand}} e o relacionamento comercial decorrente da compra.",
       "Ao utilizar o site ou adquirir um produto, você declara ter lido e compreendido estes Termos, a Política de Privacidade, as condições exibidas na página de oferta e, quando aplicável, a licença entregue com o produto."
