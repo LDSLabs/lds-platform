@@ -34,6 +34,25 @@
     "secondaryCta": "See what's included",
     "versionNote": "LDS SaaS Starter v1.0.0 · Source code and documentation"
   },
+  "productDemo": {
+    "eyebrow": "Real demonstration · 56 seconds",
+    "title": "See LDS SaaS Starter in action",
+    "intro": "In under a minute, see the backend foundation, OpenAPI documentation, Reference Application, and real validation results from version v1.0.0.",
+    "captionNote": "The on-screen captions in this demonstration are currently in Portuguese.",
+    "videoLabel": "LDS SaaS Starter v1.0.0 demonstration",
+    "fallback": "Your browser does not support video playback.",
+    "cta": "View the Founder License",
+    "summary": {
+      "title": "Video summary",
+      "scenes": [
+        "Overview of LDS SaaS Starter and its backend foundation.",
+        "OpenAPI documentation for the API resources.",
+        "Reference Application with authentication and a boarding event.",
+        "Real test results from the v1.0.0 release.",
+        "Founder License and the LDS Labs website address."
+      ]
+    }
+  },
   "problem": {
     "title": "The problem LDS SaaS Starter solves",
     "intro": "New SaaS products often repeat the same structural work:",

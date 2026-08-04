@@ -100,7 +100,7 @@
   transform: rotate(-45deg);
 }
 
-@media (max-width: 720px) {
+@media (max-width: 900px) {
   .menuToggle {
     display: inline-flex;
   }

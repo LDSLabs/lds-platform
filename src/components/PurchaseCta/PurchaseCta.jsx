@@ -9,7 +9,13 @@ import { resolveHref } from '../../utils/routing.js';
 // enabled and the checkout URL passed validation, this renders a real
 // same-tab link; otherwise it renders a disabled <button> that never
 // carries the checkout URL and never accepts a click.
-function PurchaseCta({ variant = 'primary', className, onClick }) {
+function PurchaseCta({
+  variant = 'primary',
+  className,
+  onClick,
+  labelKey = 'cta.buyLabel',
+  disabledLabelKey = 'cta.disabledLabel',
+}) {
   const { t } = useTranslation();
 
   if (salesConfig.salesEnabled && salesConfig.checkoutUrl) {
@@ -20,14 +26,14 @@ function PurchaseCta({ variant = 'primary', className, onClick }) {
         className={className}
         onClick={onClick}
       >
-        {t('cta.buyLabel')}
+        {t(labelKey)}
       </Button>
     );
   }
 
   return (
     <Button as="button" type="button" variant={variant} className={className} disabled>
-      {t('cta.disabledLabel')}
+      {t(disabledLabelKey)}
     </Button>
   );
 }
