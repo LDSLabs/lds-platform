@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import Header from './components/Header/Header.jsx'
 import Hero from './components/Hero/Hero.jsx'
+import ProductDemo from './components/ProductDemo/ProductDemo.jsx'
 import Problem from './components/Problem/Problem.jsx'
 import Features from './components/Features/Features.jsx'
 import Package from './components/Package/Package.jsx'
@@ -34,6 +35,7 @@ function App() {
         ) : (
           <>
             <Hero />
+            <ProductDemo />
             <Problem />
             <Features />
             <Package />
