@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next'
+import { Analytics } from '@vercel/analytics/react'
 import Header from './components/Header/Header.jsx'
 import Hero from './components/Hero/Hero.jsx'
 import ProductDemo from './components/ProductDemo/ProductDemo.jsx'
@@ -49,6 +50,7 @@ function App() {
         )}
       </main>
       <Footer />
+      <Analytics />
     </>
   )
 }
